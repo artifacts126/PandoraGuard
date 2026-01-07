@@ -1,0 +1,4 @@
+{"key": "originalLoc", "value": 21, "context": ["shared-prod.zkay"]}
+{"key": "time_circuit_compilation", "value": 0.04092144966125488, "context": ["shared-prod.zkay"]}
+{"key": "time_key_generation", "value": 5.245208740234375e-06, "context": ["shared-prod.zkay"]}
+{"key": "time_compileFull", "value": 1.6566104888916016, "context": ["shared-prod.zkay"]}

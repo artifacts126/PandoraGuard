@@ -1,0 +1,966 @@
+{
+    "tool": {
+        "shared-prod": {
+            "public_deploy": [
+                1019352
+            ],
+            "public_init": [
+                70763
+            ],
+            "public_stage_1": [
+                1090115
+            ],
+            "public_average_trans": [
+                42680
+            ],
+            "public_stage_2": [
+                256083
+            ],
+            "privacy_deploy_libs": [
+                4661046
+            ],
+            "privacy_deploy_self ": [
+                2087890
+            ],
+            "privacy_stage_3_1": [
+                6748936
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                766381
+            ],
+            "privacy_stage_3_2": [
+                766381
+            ],
+            "privacy_stage_3": [
+                7515317
+            ],
+            "privacy_average_trans": [
+                313038
+            ],
+            "privacy_stage_4": [
+                313038
+            ],
+            "all_stage": [
+                9174553
+            ],
+            "privacy_transformation_time": [
+                30.84382653236389
+            ],
+            "privacy_deploy_bytecode_length": [
+                9318
+            ]
+        },
+        "Odd_Even": {
+            "public_deploy": [
+                1392577
+            ],
+            "public_init": [
+                91740
+            ],
+            "public_stage_1": [
+                1484317
+            ],
+            "public_average_trans": [
+                50148
+            ],
+            "public_stage_2": [
+                551634
+            ],
+            "privacy_deploy_libs": [
+                7900595
+            ],
+            "privacy_deploy_self ": [
+                4595294
+            ],
+            "privacy_stage_3_1": [
+                12495889
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                614040
+            ],
+            "privacy_stage_3_2": [
+                614040
+            ],
+            "privacy_stage_3": [
+                13109929
+            ],
+            "privacy_average_trans": [
+                301460
+            ],
+            "privacy_stage_4": [
+                2411683
+            ],
+            "all_stage": [
+                17557563
+            ],
+            "privacy_transformation_time": [
+                26.729246854782104
+            ],
+            "privacy_deploy_bytecode_length": [
+                20843
+            ]
+        },
+        "dark-forest": {
+            "public_deploy": [
+                1560351
+            ],
+            "public_init": [
+                70785
+            ],
+            "public_stage_1": [
+                1631136
+            ],
+            "public_average_trans": [
+                45142
+            ],
+            "public_stage_2": [
+                45142
+            ],
+            "privacy_deploy_libs": [
+                9035669
+            ],
+            "privacy_deploy_self ": [
+                5335059
+            ],
+            "privacy_stage_3_1": [
+                14370728
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                313754
+            ],
+            "privacy_stage_3_2": [
+                313754
+            ],
+            "privacy_stage_3": [
+                14684482
+            ],
+            "privacy_average_trans": [
+                453595
+            ],
+            "privacy_stage_4": [
+                1360785
+            ],
+            "all_stage": [
+                17721545
+            ],
+            "privacy_transformation_time": [
+                13.197757720947266
+            ],
+            "privacy_deploy_bytecode_length": [
+                24363
+            ]
+        },
+        "MPC": {
+            "public_deploy": [
+                1075035
+            ],
+            "public_init": [
+                70740
+            ],
+            "public_stage_1": [
+                1145775
+            ],
+            "public_average_trans": [
+                43346
+            ],
+            "public_stage_2": [
+                476808
+            ],
+            "privacy_deploy_libs": [
+                3946244
+            ],
+            "privacy_deploy_self ": [
+                2418599
+            ],
+            "privacy_stage_3_1": [
+                6364843
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                1285983
+            ],
+            "privacy_stage_3_2": [
+                1285983
+            ],
+            "privacy_stage_3": [
+                7650826
+            ],
+            "privacy_average_trans": [
+                372347
+            ],
+            "privacy_stage_4": [
+                372347
+            ],
+            "all_stage": [
+                9645756
+            ],
+            "privacy_transformation_time": [
+                55.390727043151855
+            ],
+            "privacy_deploy_bytecode_length": [
+                10850
+            ]
+        },
+        "index-funds": {
+            "public_deploy": [
+                1385622
+            ],
+            "public_init": [
+                0
+            ],
+            "public_stage_1": [
+                1385622
+            ],
+            "public_average_trans": [
+                62627
+            ],
+            "public_stage_2": [
+                501018
+            ],
+            "privacy_deploy_libs": [
+                8475288
+            ],
+            "privacy_deploy_self ": [
+                4100622
+            ],
+            "privacy_stage_3_1": [
+                12575910
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                706275
+            ],
+            "privacy_stage_3_2": [
+                706275
+            ],
+            "privacy_stage_3": [
+                13282185
+            ],
+            "privacy_average_trans": [
+                247866
+            ],
+            "privacy_stage_4": [
+                743599
+            ],
+            "all_stage": [
+                15912424
+            ],
+            "privacy_transformation_time": [
+                26.773518085479736
+            ],
+            "privacy_deploy_bytecode_length": [
+                18802
+            ]
+        },
+        "oblivious-transfer": {
+            "public_deploy": [
+                1108931
+            ],
+            "public_init": [
+                70763
+            ],
+            "public_stage_1": [
+                1179694
+            ],
+            "public_average_trans": [
+                41556
+            ],
+            "public_stage_2": [
+                249339
+            ],
+            "privacy_deploy_libs": [
+                3851425
+            ],
+            "privacy_deploy_self ": [
+                2234699
+            ],
+            "privacy_stage_3_1": [
+                6086124
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                852905
+            ],
+            "privacy_stage_3_2": [
+                852905
+            ],
+            "privacy_stage_3": [
+                6939029
+            ],
+            "privacy_average_trans": [
+                306035
+            ],
+            "privacy_stage_4": [
+                612070
+            ],
+            "all_stage": [
+                8980132
+            ],
+            "privacy_transformation_time": [
+                35.81657552719116
+            ],
+            "privacy_deploy_bytecode_length": [
+                9998
+            ]
+        },
+        "dao": {
+            "public_deploy": [
+                1410686
+            ],
+            "public_init": [
+                72426
+            ],
+            "public_stage_1": [
+                1483112
+            ],
+            "public_average_trans": [
+                56233
+            ],
+            "public_stage_2": [
+                337399
+            ],
+            "privacy_deploy_libs": [
+                9595356
+            ],
+            "privacy_deploy_self ": [
+                4669546
+            ],
+            "privacy_stage_3_1": [
+                14264902
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                1152897
+            ],
+            "privacy_stage_3_2": [
+                1152897
+            ],
+            "privacy_stage_3": [
+                15417799
+            ],
+            "privacy_average_trans": [
+                360669
+            ],
+            "privacy_stage_4": [
+                1803346
+            ],
+            "all_stage": [
+                19041656
+            ],
+            "privacy_transformation_time": [
+                56.2650408744812
+            ],
+            "privacy_deploy_bytecode_length": [
+                21278
+            ]
+        },
+        "token": {
+            "public_deploy": [
+                1041259
+            ],
+            "public_init": [
+                50005
+            ],
+            "public_stage_1": [
+                1091264
+            ],
+            "public_average_trans": [
+                45059
+            ],
+            "public_stage_2": [
+                45059
+            ],
+            "privacy_deploy_libs": [
+                4768772
+            ],
+            "privacy_deploy_self ": [
+                2135287
+            ],
+            "privacy_stage_3_1": [
+                6904059
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                333555
+            ],
+            "privacy_stage_3_2": [
+                333555
+            ],
+            "privacy_stage_3": [
+                7237614
+            ],
+            "privacy_average_trans": [
+                345489
+            ],
+            "privacy_stage_4": [
+                1036468
+            ],
+            "all_stage": [
+                9410405
+            ],
+            "privacy_transformation_time": [
+                9.684479713439941
+            ],
+            "privacy_deploy_bytecode_length": [
+                9535
+            ]
+        },
+        "zether": {
+            "public_deploy": [
+                1298777
+            ],
+            "public_init": [
+                69990
+            ],
+            "public_stage_1": [
+                1368767
+            ],
+            "public_average_trans": [
+                76775
+            ],
+            "public_stage_2": [
+                230326
+            ],
+            "privacy_deploy_libs": [
+                6911452
+            ],
+            "privacy_deploy_self ": [
+                4300475
+            ],
+            "privacy_stage_3_1": [
+                11211927
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                686762
+            ],
+            "privacy_stage_3_2": [
+                686762
+            ],
+            "privacy_stage_3": [
+                11898689
+            ],
+            "privacy_average_trans": [
+                335827
+            ],
+            "privacy_stage_4": [
+                671655
+            ],
+            "all_stage": [
+                14169437
+            ],
+            "privacy_transformation_time": [
+                32.935993909835815
+            ],
+            "privacy_deploy_bytecode_length": [
+                19481
+            ]
+        },
+        "inheritance": {
+            "public_deploy": [
+                1414808
+            ],
+            "public_init": [
+                110096
+            ],
+            "public_stage_1": [
+                1524904
+            ],
+            "public_average_trans": [
+                66527
+            ],
+            "public_stage_2": [
+                199582
+            ],
+            "privacy_deploy_libs": [
+                7058428
+            ],
+            "privacy_deploy_self ": [
+                4591783
+            ],
+            "privacy_stage_3_1": [
+                11650211
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                569407
+            ],
+            "privacy_stage_3_2": [
+                569407
+            ],
+            "privacy_stage_3": [
+                12219618
+            ],
+            "privacy_average_trans": [
+                371871
+            ],
+            "privacy_stage_4": [
+                743742
+            ],
+            "all_stage": [
+                14687846
+            ],
+            "privacy_transformation_time": [
+                26.824825048446655
+            ],
+            "privacy_deploy_bytecode_length": [
+                20716
+            ]
+        }
+    },
+    "ZKAPP": {
+        "shared-prod": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                3725018
+            ],
+            "privacy_deploy_self ": [
+                1041810
+            ],
+            "privacy_stage_3_1": [
+                4766828
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                4766828
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                4766828
+            ],
+            "privacy_transformation_time": [
+                1.6996829509735107
+            ],
+            "privacy_deploy_bytecode_length": [
+                4532
+            ]
+        },
+        "Odd_Even": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                6911566
+            ],
+            "privacy_deploy_self ": [
+                3638905
+            ],
+            "privacy_stage_3_1": [
+                10550471
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                10550471
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                10550471
+            ],
+            "privacy_transformation_time": [
+                3.1421728134155273
+            ],
+            "privacy_deploy_bytecode_length": [
+                16476
+            ]
+        },
+        "dark-forest": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                8015414
+            ],
+            "privacy_deploy_self ": [
+                4369641
+            ],
+            "privacy_stage_3_1": [
+                12385055
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                12385055
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                12385055
+            ],
+            "privacy_transformation_time": [
+                3.646406888961792
+            ],
+            "privacy_deploy_bytecode_length": [
+                19951
+            ]
+        },
+        "MPC": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                2925977
+            ],
+            "privacy_deploy_self ": [
+                956514
+            ],
+            "privacy_stage_3_1": [
+                3882491
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                3882491
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                3882491
+            ],
+            "privacy_transformation_time": [
+                1.5156097412109375
+            ],
+            "privacy_deploy_bytecode_length": [
+                4137
+            ]
+        },
+        "index-funds": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                7160445
+            ],
+            "privacy_deploy_self ": [
+                2930104
+            ],
+            "privacy_stage_3_1": [
+                10090549
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                10090549
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                10090549
+            ],
+            "privacy_transformation_time": [
+                0.3175210952758789
+            ],
+            "privacy_deploy_bytecode_length": [
+                13360
+            ]
+        },
+        "oblivious-transfer": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                2831182
+            ],
+            "privacy_deploy_self ": [
+                1129777
+            ],
+            "privacy_stage_3_1": [
+                3960959
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                3960959
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                3960959
+            ],
+            "privacy_transformation_time": [
+                1.1969752311706543
+            ],
+            "privacy_deploy_bytecode_length": [
+                4940
+            ]
+        },
+        "dao": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                8575347
+            ],
+            "privacy_deploy_self ": [
+                3049484
+            ],
+            "privacy_stage_3_1": [
+                11624831
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                11624831
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                11624831
+            ],
+            "privacy_transformation_time": [
+                4.11533784866333
+            ],
+            "privacy_deploy_bytecode_length": [
+                13836
+            ]
+        },
+        "token": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                3850567
+            ],
+            "privacy_deploy_self ": [
+                1514746
+            ],
+            "privacy_stage_3_1": [
+                5365313
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                5365313
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                5365313
+            ],
+            "privacy_transformation_time": [
+                1.618736743927002
+            ],
+            "privacy_deploy_bytecode_length": [
+                6804
+            ]
+        },
+        "zether": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                5891383
+            ],
+            "privacy_deploy_self ": [
+                3079096
+            ],
+            "privacy_stage_3_1": [
+                8970479
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                8970479
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                8970479
+            ],
+            "privacy_transformation_time": [
+                2.670163631439209
+            ],
+            "privacy_deploy_bytecode_length": [
+                13963
+            ]
+        },
+        "inheritance": {
+            "public_deploy": [],
+            "public_init": [],
+            "public_stage_1": [],
+            "public_average_trans": [],
+            "public_stage_2": [],
+            "privacy_deploy_libs": [
+                5891035
+            ],
+            "privacy_deploy_self ": [
+                3449212
+            ],
+            "privacy_stage_3_1": [
+                9340247
+            ],
+            "data_migration": [
+                0
+            ],
+            "privacy_transformation": [
+                0
+            ],
+            "privacy_stage_3_2": [
+                0
+            ],
+            "privacy_stage_3": [
+                9340247
+            ],
+            "privacy_average_trans": [
+                0
+            ],
+            "privacy_stage_4": [
+                0
+            ],
+            "all_stage": [
+                9340247
+            ],
+            "privacy_transformation_time": [
+                2.793936252593994
+            ],
+            "privacy_deploy_bytecode_length": [
+                15563
+            ]
+        }
+    }
+}

@@ -1,0 +1,121 @@
+
+
+###########    contract name :  Dao     ############
+	Sensitive variables : ['funds', 'mean_target', 'min_target', 'max_target', 'coins[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]', 'coins[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'votes[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'votes[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]', 'accumulated_votes[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'accumulated_votes[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]']
+	ALVs and PLVs : ['coins[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]', 'coins[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'funds']
+When one has a final address,
+	the own variables include : {'coins', 'funds', 'max_target', 'mean_target', 'min_target', 'votes', 'accumulated_votes'}
+	the own variables with secret include : {'coins', 'funds', 'max_target', 'mean_target', 'votes', 'min_target', 'accumulated_votes'}
+	the victim variables include : {'coins', 'funds'}
+	the source variables include : {'coins', 'funds'}
+When one has not a final address,
+	the own variables include : {'coins', 'votes', 'accumulated_votes'}
+	the own variables with secret include : {'coins', 'votes', 'accumulated_votes'}
+	the victim variables include : {'coins'}
+	the source variables include : {'coins'}
+
+###########    contract name :  DarkForest     ############
+	Sensitive variables : ['planet_location_x', 'planet_location_y', 'planet_location_z', 'planet_epoch_population', 'planet_epoch_silver', 'player_birth_place[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'player_location_x', 'player_location_y', 'player_location_z', 'player_attack_x', 'player_attack_y', 'player_attack_z', 'player_population', 'player_silver']
+	ALVs and PLVs : ['player_location_x', 'player_location_y', 'player_location_z', 'player_silver', 'player_population']
+When one has a final address,
+	the own variables include : {'player_attack_z', 'planet_location_x', 'player_attack_y', 'planet_location_y', 'planet_epoch_silver', 'player_attack_x', 'planet_location_z', 'planet_epoch_population'}
+	the own variables with secret include : {'planet_epoch_silver', 'planet_location_x', 'planet_location_y', 'planet_location_z', 'planet_epoch_population'}
+	the victim variables include : set()
+	the source variables include : set()
+When one has not a final address,
+	the own variables include : {'player_location_x', 'player_location_y', 'player_location_z', 'player_silver', 'player_birth_place', 'player_population'}
+	the own variables with secret include : {'player_location_x', 'player_location_y', 'player_location_z', 'player_silver', 'player_birth_place', 'player_population'}
+	the victim variables include : {'player_location_x', 'player_location_y', 'player_location_z', 'player_silver', 'player_population'}
+	the source variables include : {'player_population', 'player_birth_place', 'player_silver'}
+
+###########    contract name :  IndexFunds     ############
+	Sensitive variables : ['balance[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'shares[0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718][0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'shares[0xE57bFE9F44b819898F47BF37E5AF72a0783e1141][0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'shares[0xe1AB8145F7E55DC933d51a18c793F901A3A0b276][0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'min_transaction_unit[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]']
+	ALVs and PLVs : ['shares[0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718][0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'shares[0xE57bFE9F44b819898F47BF37E5AF72a0783e1141][0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'shares[0xe1AB8145F7E55DC933d51a18c793F901A3A0b276][0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'balance[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]']
+When there is no final address,
+	the own variables include : {'shares', 'balance', 'min_transaction_unit'}
+	the own variables with secret include : {'shares', 'balance', 'min_transaction_unit'}
+	the victim variables include : {'shares', 'balance'}
+	the source variables include : {'balance', 'min_transaction_unit'}
+
+###########    contract name :  Inheritance     ############
+	Sensitive variables : ['balance[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]', 'total_inheritance_pledged[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]', 'inheritance_pledged_recv[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF][0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'inheritance_pledged_send[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF][0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]']
+	ALVs and PLVs : ['balance[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]', 'total_inheritance_pledged[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]']
+When there is no final address,
+	the own variables include : {'balance', 'total_inheritance_pledged', 'inheritance_pledged_recv', 'inheritance_pledged_send'}
+	the own variables with secret include : {'balance', 'total_inheritance_pledged', 'inheritance_pledged_send'}
+	the victim variables include : {'balance', 'total_inheritance_pledged'}
+	the source variables include : {'balance', 'inheritance_pledged_recv'}
+
+###########    contract name :  MPC     ############
+	Sensitive variables : ['vec', 'offset', 'result[0]', 'result[3]', 'result[9]', 'result[6]', 'result[2]', 'result[5]', 'result[8]', 'result[1]', 'result[7]', 'result[4]']
+	ALVs and PLVs : ['result[0]', 'result[3]', 'result[9]', 'result[6]', 'result[2]', 'result[5]', 'result[8]', 'result[1]', 'result[7]', 'result[4]']
+When one has a final address,
+	the own variables include : {'result', 'vec', 'offset'}
+	the own variables with secret include : {'result', 'vec', 'offset'}
+	the victim variables include : {'result'}
+	the source variables include : {'vec', 'offset'}
+When one has not a final address,
+	the own variables include : set()
+	the own variables with secret include : set()
+	the victim variables include : set()
+	the source variables include : set()
+
+###########    contract name :  ObliviousTransfer     ############
+	Sensitive variables : ['b1', 'b2', 'result[0]', 'result[3]', 'result[2]', 'result[1]', 'result[4]']
+	ALVs and PLVs : ['result[0]', 'result[3]', 'result[2]', 'result[1]', 'result[4]']
+When one has a final address,
+	the own variables include : {'b2', 'b1', 'result'}
+	the own variables with secret include : {'b2', 'result', 'b1'}
+	the victim variables include : {'result'}
+	the source variables include : {'b2', 'b1'}
+When one has not a final address,
+	the own variables include : set()
+	the own variables with secret include : set()
+	the victim variables include : set()
+	the source variables include : set()
+
+###########    contract name :  Odd_Even     ############
+	Sensitive variables : ['sum', 'balance[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'balance[0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718]', 'balance[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]']
+	ALVs and PLVs : ['sum', 'balance[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'balance[0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718]', 'balance[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]']
+When one has a final address,
+	the own variables include : {'sum', 'balance'}
+	the own variables with secret include : {'sum', 'balance'}
+	the victim variables include : {'sum', 'balance'}
+	the source variables include : {'sum', 'balance'}
+When one has not a final address,
+	the own variables include : {'balance'}
+	the own variables with secret include : {'balance'}
+	the victim variables include : {'balance'}
+	the source variables include : {'balance'}
+
+###########    contract name :  Token     ############
+	Sensitive variables : ['balance[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]']
+	ALVs and PLVs : ['balance[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]']
+When there is no final address,
+	the own variables include : {'balance'}
+	the own variables with secret include : {'balance'}
+	the victim variables include : {'balance'}
+	the source variables include : {'balance'}
+
+###########    contract name :  Zether     ############
+	Sensitive variables : ['balance[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'balance[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]', 'pending[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]', 'pending[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'vault[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]']
+	ALVs and PLVs : ['balance[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]', 'balance[0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF]']
+When there is no final address,
+	the own variables include : {'pending', 'vault', 'balance'}
+	the own variables with secret include : {'balance', 'vault'}
+	the victim variables include : {'balance'}
+	the source variables include : {'balance'}
+
+###########    contract name :  SharedProd     ############
+	Sensitive variables : ['secret', 'secret_result[0xd41c057fd1c78805AAC12B0A94a405c0461A6FBb]', 'secret_result[0xe1AB8145F7E55DC933d51a18c793F901A3A0b276]', 'secret_result[0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718]', 'secret_result[0xE57bFE9F44b819898F47BF37E5AF72a0783e1141]', 'secret_result[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]']
+	ALVs and PLVs : ['secret_result[0xd41c057fd1c78805AAC12B0A94a405c0461A6FBb]', 'secret_result[0xe1AB8145F7E55DC933d51a18c793F901A3A0b276]', 'secret_result[0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718]', 'secret_result[0xE57bFE9F44b819898F47BF37E5AF72a0783e1141]', 'secret_result[0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69]']
+When one has a final address,
+	the own variables include : {'secret', 'secret_result'}
+	the own variables with secret include : {'secret', 'secret_result'}
+	the victim variables include : {'secret_result'}
+	the source variables include : {'secret'}
+When one has not a final address,
+	the own variables include : set()
+	the own variables with secret include : set()
+	the victim variables include : set()
+	the source variables include : set()

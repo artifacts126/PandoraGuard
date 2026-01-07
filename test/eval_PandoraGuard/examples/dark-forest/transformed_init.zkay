@@ -1,0 +1,71 @@
+pragma zkay ^0.3.0;
+
+contract DarkForest {
+    address admin;
+    mapping(uint => address) planet_owner;
+    mapping(uint => uint32) planet_location_x;
+    mapping(uint => uint32) planet_location_y;
+    mapping(uint => uint32) planet_location_z;
+    mapping(uint => uint32) planet_epoch_population;
+    mapping(uint => uint32) planet_epoch_silver;
+    mapping(address => uint32) player_birth_place;
+    mapping(address => uint32) player_location_x;
+    mapping(address => uint32) player_location_y;
+    mapping(address => uint32) player_location_z;
+    mapping(address => uint32) player_attack_x;
+    mapping(address => uint32) player_attack_y;
+    mapping(address => uint32) player_attack_z;
+    mapping(address => uint32) player_population;
+    mapping(address => uint32) player_silver;
+
+    function create_or_update_planet(uint32 planet_ID, uint32 x, uint32 y) public {
+        require(me == admin);
+        planet_owner[planet_ID] = me;
+        planet_location_x[planet_ID] = x;
+        planet_location_y[planet_ID] = y;
+        planet_location_z[planet_ID] = x + y;
+        planet_epoch_population[planet_ID] = x;
+        planet_epoch_silver[planet_ID] = y;
+    }
+
+    function birth(uint32 place) public {
+        require(me != admin);
+        player_birth_place[me] = place;
+    }
+
+    function move(uint32 distance_x, uint32 distance_y, uint32 distance_z) public {
+        require(me != admin);
+        player_location_x[me] = player_birth_place[me] + distance_x;
+        player_location_y[me] = player_birth_place[me] + distance_y;
+        player_location_z[me] = player_birth_place[me] + distance_z;
+    }
+
+    function attack_planet(uint32 range_x, uint32 range_y, uint32 range_z) public {
+        require(me != admin);
+        player_attack_x[me] = player_location_x[me] + range_x;
+        player_attack_y[me] = player_location_y[me] + range_y;
+        player_attack_z[me] = player_location_z[me] + range_z;
+    }
+
+    function confirm_attack(uint32 planet_ID, address player) public {
+        require(me == admin);
+        require(player_attack_x[player] == planet_location_x[planet_ID] && player_attack_y[player] == planet_location_y[planet_ID] && player_attack_z[player] == planet_location_z[planet_ID]);
+        planet_owner[planet_ID] = player;
+    }
+
+    function epoch_add_sources(uint32 planet_ID, address player) public {
+        require(me == admin);
+        player_population[player] = player_population[player] + planet_epoch_population[planet_ID];
+        player_silver[player] = player_silver[player] + planet_epoch_silver[planet_ID];
+    }
+
+    function buy_sources(uint32 population, uint32 silver) public {
+        require(me != admin);
+        player_population[me] = player_population[me] + population;
+        player_silver[me] = player_silver[me] + silver;
+    }
+
+    function initialize() public {
+        admin = me;
+    }
+}

@@ -1,0 +1,90 @@
+pragma zkay ^0.3.0;
+
+contract DarkForest {
+    final address admin;
+    mapping(uint => address) planet_owner;
+    mapping(uint => uint32) planet_location_x_original;
+    mapping(uint => uint32) planet_location_y_original;
+    mapping(uint => uint32) planet_location_z_original;
+    mapping(uint => uint32) planet_epoch_population_original;
+    mapping(uint => uint32) planet_epoch_silver_original;
+    mapping(address => uint32) player_birth_place_original;
+    mapping(address => uint32) player_location_x_original;
+    mapping(address => uint32) player_location_y_original;
+    mapping(address => uint32) player_location_z_original;
+    mapping(address => uint32) player_attack_x_original;
+    mapping(address => uint32) player_attack_y_original;
+    mapping(address => uint32) player_attack_z_original;
+    mapping(address => uint32) player_population_original;
+    mapping(address => uint32) player_silver_original;
+    mapping(uint => uint32@admin) planet_location_x;
+    mapping(uint => uint32@admin) planet_location_y;
+    mapping(uint => uint32@admin) planet_location_z;
+    mapping(uint => uint32@admin<+>) planet_epoch_population;
+    mapping(uint => uint32@admin<+>) planet_epoch_silver;
+    mapping(address!x => uint32@x) player_birth_place;
+    mapping(address!x => uint32@x) player_location_x;
+    mapping(address!x => uint32@x) player_location_y;
+    mapping(address!x => uint32@x) player_location_z;
+    mapping(address => uint32@admin) player_attack_x;
+    mapping(address => uint32@admin) player_attack_y;
+    mapping(address => uint32@admin) player_attack_z;
+    mapping(address!x => uint32@x<+>) player_population;
+    mapping(address!x => uint32@x<+>) player_silver;
+
+    constructor() public {
+        admin = me;
+    }
+
+    function create_or_update_planet(uint32 planet_ID, uint32@me x, uint32@me y) public {
+        require(me == admin);
+        planet_owner[planet_ID] = me;
+        planet_location_x[planet_ID] = x;
+        planet_location_y[planet_ID] = y;
+        planet_location_z[planet_ID] = x + y;
+        planet_epoch_population[planet_ID] = addhom(x);
+        planet_epoch_silver[planet_ID] = addhom(y);
+    }
+
+    function birth(uint32@me place) public {
+        require(me != admin);
+        player_birth_place[me] = place;
+    }
+
+    function move(uint32 distance_x, uint32 distance_y, uint32 distance_z) public {
+        require(me != admin);
+        player_location_x[me] = player_birth_place[me] + reveal(distance_x, me);
+        player_location_y[me] = player_birth_place[me] + reveal(distance_y, me);
+        player_location_z[me] = player_birth_place[me] + reveal(distance_z, me);
+    }
+
+    function attack_planet(uint32@me range_x, uint32@me range_y, uint32@me range_z) public {
+        require(me != admin);
+        player_attack_x[me] = reveal(player_location_x[me] + range_x, admin);
+        player_attack_y[me] = reveal(player_location_y[me] + range_y, admin);
+        player_attack_z[me] = reveal(player_location_z[me] + range_z, admin);
+    }
+
+    function confirm_attack(uint32 planet_ID, address player) public {
+        require(me == admin);
+        require(reveal(player_attack_x[player] == planet_location_x[planet_ID] && player_attack_y[player] == planet_location_y[planet_ID] && player_attack_z[player] == planet_location_z[planet_ID], all));
+        planet_owner[planet_ID] = player;
+    }
+
+    function epoch_add_sources(uint32 planet_ID, address player) public {
+        require(me == admin);
+        player_population[player] = player_population[player] + reveal(planet_epoch_population[planet_ID], player);
+        player_silver[player] = player_silver[player] + reveal(planet_epoch_silver[planet_ID], player);
+    }
+
+    function buy_sources(uint32@me<+> population, uint32@me<+> silver) public {
+        require(me != admin);
+        player_population[me] = addhom(unhom(player_population[me]) + unhom(population));
+        player_silver[me] = addhom(unhom(player_silver[me]) + unhom(silver));
+    }
+
+    function consistency_transformation() public {
+        address local_var_1 = 0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69;
+        player_birth_place[local_var_1] = reveal(player_birth_place_original[local_var_1], local_var_1);
+    }
+}

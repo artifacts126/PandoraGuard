@@ -1,0 +1,94 @@
+{"key": "bytecode length", "value": 938, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "gas", "value": 248258, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "transaction_data_kb", "value": 1.833984375, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "bytecode length", "value": 936, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "elgamal"]}
+{"key": "gas", "value": 247838, "context": ["deploy_pki", "elgamal"]}
+{"key": "transaction_data_kb", "value": 1.830078125, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(6325526332278667850545639338246805286493399800719345945889375825699175625225,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(449007656374715091223839500040442942948035534249706623566668640956629123334, 4179427941492315070396959285269811124855967820019787560315777753392402590553)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(19090310951707302316100886367560642938039444374027034457973349127870599743883,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(13701998475233943465458696751977660315689779626931201443029885127224748799894, 16016799950875163697800280968893391004399733300328865076169153407683330223977)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "originalLoc", "value": 0, "context": ["constructor_0"]}
+{"key": "bytecode length", "value": 7495, "context": ["constructor_0", "constructor", "zk__Verify_Dao_set_target"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_Dao_set_target"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_Dao_set_target"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_Dao_set_target"]}
+{"key": "gas", "value": 1663601, "context": ["constructor_0", "constructor", "zk__Verify_Dao_set_target"]}
+{"key": "transaction_data_kb", "value": 14.640625, "context": ["constructor_0", "constructor", "zk__Verify_Dao_set_target"]}
+{"key": "time_transaction_full", "value": 0.05389809608459473, "context": ["constructor_0", "constructor", "zk__Verify_Dao_set_target"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_Dao_fund"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_Dao_fund"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_Dao_fund"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_Dao_fund"]}
+{"key": "gas", "value": 1020231, "context": ["constructor_0", "constructor", "zk__Verify_Dao_fund"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_Dao_fund"]}
+{"key": "time_transaction_full", "value": 0.05152750015258789, "context": ["constructor_0", "constructor", "zk__Verify_Dao_fund"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_Dao_burn"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_Dao_burn"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_Dao_burn"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_Dao_burn"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_Dao_burn"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_Dao_burn"]}
+{"key": "time_transaction_full", "value": 0.05173444747924805, "context": ["constructor_0", "constructor", "zk__Verify_Dao_burn"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_Dao_buy_votes"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_Dao_buy_votes"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_Dao_buy_votes"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_Dao_buy_votes"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_Dao_buy_votes"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_Dao_buy_votes"]}
+{"key": "time_transaction_full", "value": 0.05364680290222168, "context": ["constructor_0", "constructor", "zk__Verify_Dao_buy_votes"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_Dao_start"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_Dao_start"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_Dao_start"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_Dao_start"]}
+{"key": "gas", "value": 1020267, "context": ["constructor_0", "constructor", "zk__Verify_Dao_start"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_Dao_start"]}
+{"key": "time_transaction_full", "value": 0.05615568161010742, "context": ["constructor_0", "constructor", "zk__Verify_Dao_start"]}
+{"key": "bytecode length", "value": 4512, "context": ["constructor_0", "constructor", "zk__Verify_Dao_dao"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_Dao_dao"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_Dao_dao"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_Dao_dao"]}
+{"key": "gas", "value": 1020021, "context": ["constructor_0", "constructor", "zk__Verify_Dao_dao"]}
+{"key": "transaction_data_kb", "value": 8.814453125, "context": ["constructor_0", "constructor", "zk__Verify_Dao_dao"]}
+{"key": "time_transaction_full", "value": 0.0538477897644043, "context": ["constructor_0", "constructor", "zk__Verify_Dao_dao"]}
+{"key": "bytecode length", "value": 4512, "context": ["constructor_0", "constructor", "zk__Verify_Dao_decide"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_Dao_decide"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_Dao_decide"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_Dao_decide"]}
+{"key": "gas", "value": 1020069, "context": ["constructor_0", "constructor", "zk__Verify_Dao_decide"]}
+{"key": "transaction_data_kb", "value": 8.814453125, "context": ["constructor_0", "constructor", "zk__Verify_Dao_decide"]}
+{"key": "time_transaction_full", "value": 0.05026578903198242, "context": ["constructor_0", "constructor", "zk__Verify_Dao_decide"]}
+{"key": "bytecode length", "value": 13836, "context": ["constructor_0", "constructor", "Dao"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "Dao"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "Dao"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "Dao"]}
+{"key": "gas", "value": 3049484, "context": ["constructor_0", "constructor", "Dao"]}
+{"key": "transaction_data_kb", "value": 27.025390625, "context": ["constructor_0", "constructor", "Dao"]}
+{"key": "time_transaction_full", "value": 3.7442617416381836, "context": ["constructor_0"]}
+{"key": "time_all_transactions", "value": 4.552825450897217, "context": []}

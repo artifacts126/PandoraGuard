@@ -1,0 +1,1 @@
+{"zkay-version": "0.3.0", "solc-version": "v0.8.23", "zkay-options": {"proving_scheme": "groth16", "snark_backend": "jsnark", "main_crypto_backend": null, "addhom_crypto_backend": null, "opt_solc_optimizer_runs": 1000, "opt_hash_threshold": 0, "opt_eval_constexpr_in_circuit": true, "opt_cache_circuit_inputs": true, "opt_cache_circuit_outputs": true}}

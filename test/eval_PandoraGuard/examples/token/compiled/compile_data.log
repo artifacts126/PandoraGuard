@@ -1,0 +1,4 @@
+{"key": "originalLoc", "value": 20, "context": ["token.zkay"]}
+{"key": "time_circuit_compilation", "value": 0.05932259559631348, "context": ["token.zkay"]}
+{"key": "time_key_generation", "value": 8.344650268554688e-06, "context": ["token.zkay"]}
+{"key": "time_compileFull", "value": 2.873213529586792, "context": ["token.zkay"]}

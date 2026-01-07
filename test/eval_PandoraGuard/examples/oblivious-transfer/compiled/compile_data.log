@@ -1,0 +1,4 @@
+{"key": "originalLoc", "value": 21, "context": ["oblivious-transfer.zkay"]}
+{"key": "time_circuit_compilation", "value": 0.05123639106750488, "context": ["oblivious-transfer.zkay"]}
+{"key": "time_key_generation", "value": 4.76837158203125e-06, "context": ["oblivious-transfer.zkay"]}
+{"key": "time_compileFull", "value": 2.3640098571777344, "context": ["oblivious-transfer.zkay"]}

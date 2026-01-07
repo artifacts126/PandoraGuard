@@ -1,0 +1,72 @@
+pragma zkay ^0.3.0;
+
+// META-NAME DAO
+// META-DESC Raise funds through voting.
+// META-ADD
+
+contract Dao {
+	final address admin;
+	uint32@admin<+> funds;
+	uint32@admin<+> mean_target;
+	uint32@admin<+> min_target;
+	uint32@admin<+> max_target;
+	
+	uint counter;
+	bool agree_dao;
+
+	mapping(address!x => uint32@x<+>) coins;
+	mapping(address!x => uint32@x<+>) votes;
+	mapping(address!x => uint32@x<+>) accumulated_votes;
+
+	constructor() public {
+		admin = me;
+		agree_dao = false;
+	}
+	
+	function set_target(uint32@me<+> mean, uint32@me<+> min, uint32@me<+> max) public {
+	    require(me == admin);
+	    mean_target = mean;
+	    min_target = min;
+	    max_target = max;
+	}
+	
+	function fund() public payable {
+		coins[me] += uint32(msg.value);
+	}
+
+	function burn(uint32 val) public {
+	    require(reveal(coins[me] >= val, all));
+	    coins[me] -= val;
+	    msg.sender.transfer(val);
+	}
+
+	function buy_votes(uint32@me<+> vote) public {
+	    require(reveal(coins[me] >= vote, all));
+	    coins[me] -= vote;
+	    votes[me] += vote;
+	}
+
+	function start(uint32@me<+> vote) public {
+	    require(me == admin);
+	    require(reveal(votes[me] >= vote, all));
+	    funds = vote;
+	    votes[me] -= vote;
+	    accumulated_votes[me] += vote;
+	}
+
+	function dao(uint32@me<+> vote) public {
+	    require(me != admin);
+	    require(reveal(votes[me] >= vote, all));
+	    funds += reveal(vote, admin);
+	    votes[me] -= vote;
+	    accumulated_votes[me] += vote;
+	    counter += 1;
+	}
+	
+	function decide() public {
+	    require(me == admin);
+	    require(reveal(funds >= min_target && funds <= max_target && funds >= mean_target*counter, all));
+	    agree_dao = true;
+	}
+
+}

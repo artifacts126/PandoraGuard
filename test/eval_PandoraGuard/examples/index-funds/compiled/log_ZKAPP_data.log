@@ -1,0 +1,86 @@
+{"key": "bytecode length", "value": 938, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "gas", "value": 248258, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "transaction_data_kb", "value": 1.833984375, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "bytecode length", "value": 936, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "elgamal"]}
+{"key": "gas", "value": 247838, "context": ["deploy_pki", "elgamal"]}
+{"key": "transaction_data_kb", "value": 1.830078125, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(6325526332278667850545639338246805286493399800719345945889375825699175625225,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(449007656374715091223839500040442942948035534249706623566668640956629123334, 4179427941492315070396959285269811124855967820019787560315777753392402590553)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(19090310951707302316100886367560642938039444374027034457973349127870599743883,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(13701998475233943465458696751977660315689779626931201443029885127224748799894, 16016799950875163697800280968893391004399733300328865076169153407683330223977)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "originalLoc", "value": 0, "context": []}
+{"key": "bytecode length", "value": 4512, "context": ["constructor", "zk__Verify_IndexFunds_pay_into"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "zk__Verify_IndexFunds_pay_into"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "zk__Verify_IndexFunds_pay_into"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "zk__Verify_IndexFunds_pay_into"]}
+{"key": "gas", "value": 1020057, "context": ["constructor", "zk__Verify_IndexFunds_pay_into"]}
+{"key": "transaction_data_kb", "value": 8.814453125, "context": ["constructor", "zk__Verify_IndexFunds_pay_into"]}
+{"key": "time_transaction_full", "value": 0.05514383316040039, "context": ["constructor", "zk__Verify_IndexFunds_pay_into"]}
+{"key": "bytecode length", "value": 4512, "context": ["constructor", "zk__Verify_IndexFunds_pay_forward"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "zk__Verify_IndexFunds_pay_forward"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "zk__Verify_IndexFunds_pay_forward"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "zk__Verify_IndexFunds_pay_forward"]}
+{"key": "gas", "value": 1020033, "context": ["constructor", "zk__Verify_IndexFunds_pay_forward"]}
+{"key": "transaction_data_kb", "value": 8.814453125, "context": ["constructor", "zk__Verify_IndexFunds_pay_forward"]}
+{"key": "time_transaction_full", "value": 0.05061912536621094, "context": ["constructor", "zk__Verify_IndexFunds_pay_forward"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor", "zk__Verify_IndexFunds_pay_out"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "zk__Verify_IndexFunds_pay_out"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "zk__Verify_IndexFunds_pay_out"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "zk__Verify_IndexFunds_pay_out"]}
+{"key": "gas", "value": 1020279, "context": ["constructor", "zk__Verify_IndexFunds_pay_out"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor", "zk__Verify_IndexFunds_pay_out"]}
+{"key": "time_transaction_full", "value": 0.0504302978515625, "context": ["constructor", "zk__Verify_IndexFunds_pay_out"]}
+{"key": "bytecode length", "value": 5666, "context": ["constructor", "zk__Verify_IndexFunds_transaction_unit"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "zk__Verify_IndexFunds_transaction_unit"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "zk__Verify_IndexFunds_transaction_unit"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "zk__Verify_IndexFunds_transaction_unit"]}
+{"key": "gas", "value": 1268954, "context": ["constructor", "zk__Verify_IndexFunds_transaction_unit"]}
+{"key": "transaction_data_kb", "value": 11.068359375, "context": ["constructor", "zk__Verify_IndexFunds_transaction_unit"]}
+{"key": "time_transaction_full", "value": 0.05352044105529785, "context": ["constructor", "zk__Verify_IndexFunds_transaction_unit"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor", "zk__Verify_IndexFunds_buy_shares"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "zk__Verify_IndexFunds_buy_shares"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "zk__Verify_IndexFunds_buy_shares"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "zk__Verify_IndexFunds_buy_shares"]}
+{"key": "gas", "value": 1020219, "context": ["constructor", "zk__Verify_IndexFunds_buy_shares"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor", "zk__Verify_IndexFunds_buy_shares"]}
+{"key": "time_transaction_full", "value": 0.054631710052490234, "context": ["constructor", "zk__Verify_IndexFunds_buy_shares"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor", "zk__Verify_IndexFunds_sell_shares"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "zk__Verify_IndexFunds_sell_shares"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "zk__Verify_IndexFunds_sell_shares"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "zk__Verify_IndexFunds_sell_shares"]}
+{"key": "gas", "value": 1020255, "context": ["constructor", "zk__Verify_IndexFunds_sell_shares"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor", "zk__Verify_IndexFunds_sell_shares"]}
+{"key": "time_transaction_full", "value": 0.05317568778991699, "context": ["constructor", "zk__Verify_IndexFunds_sell_shares"]}
+{"key": "bytecode length", "value": 13360, "context": ["constructor", "IndexFunds"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "IndexFunds"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "IndexFunds"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "IndexFunds"]}
+{"key": "gas", "value": 2930104, "context": ["constructor", "IndexFunds"]}
+{"key": "transaction_data_kb", "value": 26.095703125, "context": ["constructor", "IndexFunds"]}
+{"key": "time_all_transactions", "value": 3.7254655361175537, "context": []}

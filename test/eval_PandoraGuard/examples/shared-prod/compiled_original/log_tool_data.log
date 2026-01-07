@@ -1,0 +1,63 @@
+{"key": "bytecode length", "value": 2938, "context": ["constructor", "SharedProd"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "SharedProd"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "SharedProd"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "SharedProd"]}
+{"key": "gas", "value": 676158, "context": ["constructor", "SharedProd"]}
+{"key": "transaction_data_kb", "value": 5.740234375, "context": ["constructor", "SharedProd"]}
+{"key": "bytecode length", "value": 3130, "context": []}
+{"key": "function_name", "value": "constructor", "context": []}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": []}
+{"key": "function_value", "value": "None", "context": []}
+{"key": "function_arg_0", "value": "0x153b84F377C6C7a7D93Bd9a717E48097Ca6Cfd11", "context": []}
+{"key": "function_arg_1", "value": "b''", "context": []}
+{"key": "gas", "value": 343194, "context": []}
+{"key": "transaction_data_kb", "value": 6.365234375, "context": []}
+{"key": "function_name", "value": "initialize", "context": ["initialize_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["initialize_0"]}
+{"key": "function_value", "value": "None", "context": ["initialize_0"]}
+{"key": "gas", "value": 70763, "context": ["initialize_0"]}
+{"key": "transaction_data_kb", "value": 0.009765625, "context": ["initialize_0"]}
+{"key": "time_transaction_full", "value": 0.03491997718811035, "context": ["initialize_0"]}
+{"key": "function_name", "value": "set_secret", "context": ["set_secret_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["set_secret_0"]}
+{"key": "function_value", "value": "None", "context": ["set_secret_0"]}
+{"key": "function_arg_0", "value": "2", "context": ["set_secret_0"]}
+{"key": "gas", "value": 30008, "context": ["set_secret_0"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["set_secret_0"]}
+{"key": "time_transaction_full", "value": 0.08190536499023438, "context": ["set_secret_0"]}
+{"key": "function_name", "value": "foo", "context": ["foo_0"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["foo_0"]}
+{"key": "function_value", "value": "None", "context": ["foo_0"]}
+{"key": "function_arg_0", "value": "1", "context": ["foo_0"]}
+{"key": "gas", "value": 45215, "context": ["foo_0"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["foo_0"]}
+{"key": "time_transaction_full", "value": 0.08149290084838867, "context": ["foo_0"]}
+{"key": "function_name", "value": "foo", "context": ["foo_1"]}
+{"key": "function_sender", "value": "0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718", "context": ["foo_1"]}
+{"key": "function_value", "value": "None", "context": ["foo_1"]}
+{"key": "function_arg_0", "value": "2", "context": ["foo_1"]}
+{"key": "gas", "value": 45215, "context": ["foo_1"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["foo_1"]}
+{"key": "time_transaction_full", "value": 0.0819389820098877, "context": ["foo_1"]}
+{"key": "function_name", "value": "foo", "context": ["foo_2"]}
+{"key": "function_sender", "value": "0xe1AB8145F7E55DC933d51a18c793F901A3A0b276", "context": ["foo_2"]}
+{"key": "function_value", "value": "None", "context": ["foo_2"]}
+{"key": "function_arg_0", "value": "3", "context": ["foo_2"]}
+{"key": "gas", "value": 45215, "context": ["foo_2"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["foo_2"]}
+{"key": "time_transaction_full", "value": 0.08131957054138184, "context": ["foo_2"]}
+{"key": "function_name", "value": "foo", "context": ["foo_3"]}
+{"key": "function_sender", "value": "0xE57bFE9F44b819898F47BF37E5AF72a0783e1141", "context": ["foo_3"]}
+{"key": "function_value", "value": "None", "context": ["foo_3"]}
+{"key": "function_arg_0", "value": "4", "context": ["foo_3"]}
+{"key": "gas", "value": 45215, "context": ["foo_3"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["foo_3"]}
+{"key": "time_transaction_full", "value": 0.08101296424865723, "context": ["foo_3"]}
+{"key": "function_name", "value": "foo", "context": ["foo_4"]}
+{"key": "function_sender", "value": "0xd41c057fd1c78805AAC12B0A94a405c0461A6FBb", "context": ["foo_4"]}
+{"key": "function_value", "value": "None", "context": ["foo_4"]}
+{"key": "function_arg_0", "value": "5", "context": ["foo_4"]}
+{"key": "gas", "value": 45215, "context": ["foo_4"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["foo_4"]}
+{"key": "time_transaction_full", "value": 0.07981443405151367, "context": ["foo_4"]}
+{"key": "time_all_transactions", "value": 2.5377349853515625, "context": []}

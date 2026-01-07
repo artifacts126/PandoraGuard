@@ -1,0 +1,25 @@
+pragma zkay ^0.3.0;
+
+// META-NAME shared-prod
+// META-DESC Increasing a shared number using multiplication.
+// META-ADD
+// META-MULT
+
+contract SharedProd {
+    address owner;
+    uint32 secret;
+    mapping(address => uint32) secret_result;
+
+    constructor() public {
+        owner = me;
+    }
+
+    function set_secret(uint32 x) public {
+        require(me == owner);
+        secret = x;
+    }
+
+    function foo(uint32 x) public {
+        secret_result[me] = secret * x;
+    }
+}

@@ -1,0 +1,51 @@
+pragma zkay ^0.3.0;
+
+contract MPC {
+    final address receiver;
+    uint32 vec_original;
+    uint32 offset_original;
+    mapping(uint => uint32) result_original;
+    uint32@receiver<+> vec;
+    uint32@receiver<+> offset;
+    mapping(uint => uint32@receiver<+>) result;
+
+    constructor() public {
+        receiver = me;
+    }
+
+    function set_entry(uint32@me<+> val, uint32@me<+> os) public {
+        require(me == receiver);
+        vec = val;
+        offset = os;
+    }
+
+    function compute(uint32 index, uint32@me<+> x) public {
+        require(index >= 0 && index <= 9);
+        result[index] = (vec + offset * index) * reveal(x, receiver);
+    }
+
+    function consistency_transformation() public {
+        vec = reveal(vec_original, receiver);
+        offset = reveal(offset_original, receiver);
+        uint local_var_1 = 2;
+        result[local_var_1] = reveal(result_original[local_var_1], receiver);
+        uint local_var_2 = 3;
+        result[local_var_2] = reveal(result_original[local_var_2], receiver);
+        uint local_var_3 = 5;
+        result[local_var_3] = reveal(result_original[local_var_3], receiver);
+        uint local_var_4 = 8;
+        result[local_var_4] = reveal(result_original[local_var_4], receiver);
+        uint local_var_5 = 1;
+        result[local_var_5] = reveal(result_original[local_var_5], receiver);
+        uint local_var_6 = 7;
+        result[local_var_6] = reveal(result_original[local_var_6], receiver);
+        uint local_var_7 = 4;
+        result[local_var_7] = reveal(result_original[local_var_7], receiver);
+        uint local_var_8 = 0;
+        result[local_var_8] = reveal(result_original[local_var_8], receiver);
+        uint local_var_9 = 9;
+        result[local_var_9] = reveal(result_original[local_var_9], receiver);
+        uint local_var_10 = 6;
+        result[local_var_10] = reveal(result_original[local_var_10], receiver);
+    }
+}

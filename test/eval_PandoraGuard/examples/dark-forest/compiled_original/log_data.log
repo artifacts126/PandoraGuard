@@ -1,0 +1,52 @@
+{"key": "function_name", "value": "constructor", "context": ["constructor", "DarkForest"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "DarkForest"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "DarkForest"]}
+{"key": "gas", "value": 1620558, "context": ["constructor", "DarkForest"]}
+{"key": "transaction_data_kb", "value": 14.275390625, "context": ["constructor", "DarkForest"]}
+{"key": "function_name", "value": "constructor", "context": []}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": []}
+{"key": "function_value", "value": "None", "context": []}
+{"key": "function_arg_0", "value": "0x153b84F377C6C7a7D93Bd9a717E48097Ca6Cfd11", "context": []}
+{"key": "function_arg_1", "value": "b''", "context": []}
+{"key": "gas", "value": 343194, "context": []}
+{"key": "transaction_data_kb", "value": 6.365234375, "context": []}
+{"key": "function_name", "value": "initialize", "context": ["initialize_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["initialize_0"]}
+{"key": "function_value", "value": "None", "context": ["initialize_0"]}
+{"key": "gas", "value": 70753, "context": ["initialize_0"]}
+{"key": "transaction_data_kb", "value": 0.009765625, "context": ["initialize_0"]}
+{"key": "time_transaction_full", "value": 0.03453540802001953, "context": ["initialize_0"]}
+{"key": "function_name", "value": "create_planet", "context": ["create_planet_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["create_planet_0"]}
+{"key": "function_value", "value": "None", "context": ["create_planet_0"]}
+{"key": "function_arg_0", "value": "1", "context": ["create_planet_0"]}
+{"key": "function_arg_1", "value": "45", "context": ["create_planet_0"]}
+{"key": "function_arg_2", "value": "55", "context": ["create_planet_0"]}
+{"key": "function_arg_3", "value": "10", "context": ["create_planet_0"]}
+{"key": "function_arg_4", "value": "5", "context": ["create_planet_0"]}
+{"key": "gas", "value": 130576, "context": ["create_planet_0"]}
+{"key": "transaction_data_kb", "value": 0.322265625, "context": ["create_planet_0"]}
+{"key": "time_transaction_full", "value": 0.08114433288574219, "context": ["create_planet_0"]}
+{"key": "function_name", "value": "pay_into", "context": ["pay_into_0"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["pay_into_0"]}
+{"key": "function_value", "value": "1000", "context": ["pay_into_0"]}
+{"key": "gas", "value": 45089, "context": ["pay_into_0"]}
+{"key": "transaction_data_kb", "value": 0.009765625, "context": ["pay_into_0"]}
+{"key": "time_transaction_full", "value": 0.08132648468017578, "context": ["pay_into_0"]}
+{"key": "function_name", "value": "buy_population_silver", "context": ["buy_population_silver_0"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["buy_population_silver_0"]}
+{"key": "function_value", "value": "None", "context": ["buy_population_silver_0"]}
+{"key": "function_arg_0", "value": "5", "context": ["buy_population_silver_0"]}
+{"key": "function_arg_1", "value": "5", "context": ["buy_population_silver_0"]}
+{"key": "gas", "value": 99051, "context": ["buy_population_silver_0"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["buy_population_silver_0"]}
+{"key": "time_transaction_full", "value": 0.2748863697052002, "context": ["buy_population_silver_0"]}
+{"key": "function_name", "value": "move_X_Y", "context": ["move_X_Y_0"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["move_X_Y_0"]}
+{"key": "function_value", "value": "None", "context": ["move_X_Y_0"]}
+{"key": "function_arg_0", "value": "2", "context": ["move_X_Y_0"]}
+{"key": "function_arg_1", "value": "2", "context": ["move_X_Y_0"]}
+{"key": "gas", "value": 84139, "context": ["move_X_Y_0"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["move_X_Y_0"]}
+{"key": "time_transaction_full", "value": 0.2749752998352051, "context": ["move_X_Y_0"]}
+{"key": "time_all_transactions", "value": 2.2418689727783203, "context": []}

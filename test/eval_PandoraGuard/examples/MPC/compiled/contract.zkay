@@ -1,0 +1,29 @@
+pragma zkay ^0.3.0;
+
+// META-NAME MPC
+// META-DESC Secure Multi-party Computation.
+// META-ADD
+// META-MULT
+
+contract MPC {
+    final address receiver;
+
+    uint32@receiver<+> vec;
+    uint32@receiver<+> offset;
+    mapping(uint => uint32@receiver<+>) result;
+
+    constructor() public {
+        receiver = me;
+    }
+
+    function set_entry(uint32@me<+> val, uint32@me<+> os) public {
+        require(me == receiver);
+        vec = val;
+        offset = os;
+    }
+
+    function compute(uint32 index, uint32@me<+> x) public {
+        require(index>=0 && index<=9);
+        result[index] = (vec + offset * index) * reveal(x, receiver);
+    }
+}

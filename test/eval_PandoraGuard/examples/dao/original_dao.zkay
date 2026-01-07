@@ -1,0 +1,72 @@
+pragma zkay ^0.3.0;
+
+// META-NAME DAO
+// META-DESC Raise funds through voting.
+// META-ADD
+
+contract Dao {
+	address admin;
+	uint32 funds;
+	uint32 mean_target;
+	uint32 min_target;
+	uint32 max_target;
+
+	uint counter;
+	bool agree_dao;
+
+	mapping(address => uint32) coins;
+	mapping(address => uint32) votes;
+	mapping(address => uint32) accumulated_votes;
+
+	constructor() public {
+		admin = me;
+		agree_dao = false;
+	}
+
+	function set_target(uint32 mean, uint32 min, uint32 max) public {
+	    require(me == admin);
+	    mean_target = mean;
+	    min_target = min;
+	    max_target = max;
+	}
+
+	function fund() public payable {
+		coins[me] += uint32(msg.value);
+	}
+
+	function burn(uint32 val) public {
+	    require(coins[me] >= val);
+	    coins[me] -= val;
+	    msg.sender.transfer(val);
+	}
+
+	function buy_votes(uint32 vote) public {
+	    require(coins[me] >= vote);
+	    coins[me] -= vote;
+	    votes[me] += vote;
+	}
+
+	function start(uint32 vote) public {
+	    require(me == admin);
+	    require(votes[me] >= vote);
+	    funds = vote;
+	    votes[me] -= vote;
+	    accumulated_votes[me] += vote;
+	}
+
+	function dao(uint32 vote) public {
+	    require(me != admin);
+	    require(votes[me] >= vote);
+	    funds += vote;
+	    votes[me] -= vote;
+	    accumulated_votes[me] += vote;
+	    counter += 1;
+	}
+
+	function decide() public {
+	    require(me == admin);
+	    require(funds >= min_target && funds <= max_target && funds >= mean_target*counter);
+	    agree_dao = true;
+	}
+
+}

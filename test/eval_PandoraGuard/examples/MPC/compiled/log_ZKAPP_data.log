@@ -1,0 +1,41 @@
+{"key": "bytecode length", "value": 936, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "elgamal"]}
+{"key": "gas", "value": 247838, "context": ["deploy_pki", "elgamal"]}
+{"key": "transaction_data_kb", "value": 1.830078125, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(449007656374715091223839500040442942948035534249706623566668640956629123334, 4179427941492315070396959285269811124855967820019787560315777753392402590553)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(13701998475233943465458696751977660315689779626931201443029885127224748799894, 16016799950875163697800280968893391004399733300328865076169153407683330223977)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "originalLoc", "value": 0, "context": ["constructor_0"]}
+{"key": "bytecode length", "value": 6690, "context": ["constructor_0", "constructor", "zk__Verify_MPC_set_entry"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_MPC_set_entry"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_MPC_set_entry"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_MPC_set_entry"]}
+{"key": "gas", "value": 1489922, "context": ["constructor_0", "constructor", "zk__Verify_MPC_set_entry"]}
+{"key": "transaction_data_kb", "value": 13.068359375, "context": ["constructor_0", "constructor", "zk__Verify_MPC_set_entry"]}
+{"key": "time_transaction_full", "value": 0.058577537536621094, "context": ["constructor_0", "constructor", "zk__Verify_MPC_set_entry"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_MPC_compute"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_MPC_compute"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_MPC_compute"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_MPC_compute"]}
+{"key": "gas", "value": 1020231, "context": ["constructor_0", "constructor", "zk__Verify_MPC_compute"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_MPC_compute"]}
+{"key": "time_transaction_full", "value": 0.05236983299255371, "context": ["constructor_0", "constructor", "zk__Verify_MPC_compute"]}
+{"key": "bytecode length", "value": 4137, "context": ["constructor_0", "constructor", "MPC"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "MPC"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "MPC"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "MPC"]}
+{"key": "gas", "value": 956514, "context": ["constructor_0", "constructor", "MPC"]}
+{"key": "transaction_data_kb", "value": 8.08203125, "context": ["constructor_0", "constructor", "MPC"]}
+{"key": "time_transaction_full", "value": 1.4046623706817627, "context": ["constructor_0"]}
+{"key": "time_all_transactions", "value": 1.6485116481781006, "context": []}

@@ -1,0 +1,4 @@
+{"key": "originalLoc", "value": 69, "context": ["Odd_Even.zkay"]}
+{"key": "time_circuit_compilation", "value": 0.2342510223388672, "context": ["Odd_Even.zkay"]}
+{"key": "time_key_generation", "value": 1.6689300537109375e-06, "context": ["Odd_Even.zkay"]}
+{"key": "time_compileFull", "value": 6.179670095443726, "context": ["Odd_Even.zkay"]}

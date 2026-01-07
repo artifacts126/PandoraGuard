@@ -1,0 +1,158 @@
+{"key": "bytecode length", "value": 938, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "gas", "value": 248258, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "transaction_data_kb", "value": 1.833984375, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "bytecode length", "value": 936, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "elgamal"]}
+{"key": "gas", "value": 247838, "context": ["deploy_pki", "elgamal"]}
+{"key": "transaction_data_kb", "value": 1.830078125, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(6325526332278667850545639338246805286493399800719345945889375825699175625225,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(449007656374715091223839500040442942948035534249706623566668640956629123334, 4179427941492315070396959285269811124855967820019787560315777753392402590553)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "time_transaction_full", "value": 0.051226139068603516, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "bytecode length", "value": 4899, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "gas", "value": 1103410, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "transaction_data_kb", "value": 9.5703125, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "time_transaction_full", "value": 0.05230236053466797, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "bytecode length", "value": 4512, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "gas", "value": 1020045, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "transaction_data_kb", "value": 8.814453125, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "time_transaction_full", "value": 0.05280160903930664, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "time_transaction_full", "value": 0.05205965042114258, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "time_transaction_full", "value": 0.04974079132080078, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "gas", "value": 1020279, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "time_transaction_full", "value": 0.05328249931335449, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "gas", "value": 1020267, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "time_transaction_full", "value": 0.05773806571960449, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_consistency_transformation"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_consistency_transformation"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_consistency_transformation"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_consistency_transformation"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_consistency_transformation"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_consistency_transformation"]}
+{"key": "time_transaction_full", "value": 0.050092220306396484, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_consistency_transformation"]}
+{"key": "bytecode length", "value": 24363, "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "gas", "value": 5300568, "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "transaction_data_kb", "value": 47.5859375, "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "function_name", "value": "upgradeTo", "context": ["constructor_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0"]}
+{"key": "function_arg_0", "value": "0x550D108F2D3Db72F40C5f37d29040e1912E985A0", "context": ["constructor_0"]}
+{"key": "gas", "value": 34491, "context": ["constructor_0"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["constructor_0"]}
+{"key": "time_transaction_full", "value": 5.643375396728516, "context": ["constructor_0"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(19090310951707302316100886367560642938039444374027034457973349127870599743883,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(13701998475233943465458696751977660315689779626931201443029885127224748799894, 16016799950875163697800280968893391004399733300328865076169153407683330223977)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "time_jsnark_prepare_proof", "value": 0.589231014251709, "context": ["consistency_transformation_0"]}
+{"key": "time_libsnark_gen_proof", "value": 4.9362146854400635, "context": ["consistency_transformation_0"]}
+{"key": "time_generate_proof", "value": 5.5306291580200195, "context": ["consistency_transformation_0"]}
+{"key": "function_name", "value": "consistency_transformation", "context": ["consistency_transformation_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["consistency_transformation_0"]}
+{"key": "function_value", "value": "None", "context": ["consistency_transformation_0"]}
+{"key": "function_arg_0", "value": "[5062654960064770497668812968984274260973670730847392171221, 5488358737212143410869573243331600103758534892435638501285]", "context": ["consistency_transformation_0"]}
+{"key": "function_arg_1", "value": "[11708009052928565222664861282212670842204303415001332621828380889129121277425, 3211763496654533917694971875574782410812260793584255031233303175627555380161, 3874220130858995983187985542334214015158471316287190532918469892339852530376, 7280088381780965929072909911357257392881858234051313167367803647086260335591, 21862307184213128561663940564911108642882514493656601023659953115708808436363, 8394522868395794771692047600923966634386070216655704146721771829507216930694, 8610744432371877469754724498090149842753307719900272801407290781534829720099, 9114447029694736105387321158889455204658550322313448150465209250498929597270]", "context": ["consistency_transformation_0"]}
+{"key": "gas", "value": 313754, "context": ["consistency_transformation_0"]}
+{"key": "transaction_data_kb", "value": 0.759765625, "context": ["consistency_transformation_0"]}
+{"key": "time_transaction_full", "value": 7.085046768188477, "context": ["consistency_transformation_0"]}
+{"key": "time_jsnark_prepare_proof", "value": 0.42374467849731445, "context": ["birth_1"]}
+{"key": "time_libsnark_gen_proof", "value": 2.9946646690368652, "context": ["birth_1"]}
+{"key": "time_generate_proof", "value": 3.4222190380096436, "context": ["birth_1"]}
+{"key": "function_name", "value": "birth", "context": ["birth_1"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["birth_1"]}
+{"key": "function_value", "value": "None", "context": ["birth_1"]}
+{"key": "function_arg_0", "value": "[4427447980561023094324993824624608106392255594543833213396, 3575288581552555429565396863929013158820861650404345022713, 19090310951707302316100886367560642938039444374027034457973349127870599743883]", "context": ["birth_1"]}
+{"key": "function_arg_1", "value": "[]", "context": ["birth_1"]}
+{"key": "function_arg_2", "value": "[5423352379445410725267913971935864787053901962494776637474722034804810812607, 10586479144450278219878940896902855461000619658943432603734025102309162828230, 9859900333135980141707838418200618430612014384079082787737296538165292126082, 12419468079333973520702981441888149975643863716243920404466935693668514294627, 15299761025969343736707754801693024640013560291765115670944536888004615111216, 10557025591200223641395435888979308526750262049330762885332822510983632520412, 8244391311834385367108098586369351970934537314117614354066618102660437618636, 15840136003153011736214742440437443178715742122993365478515043639550747651374]", "context": ["birth_1"]}
+{"key": "gas", "value": 278825, "context": ["birth_1"]}
+{"key": "transaction_data_kb", "value": 0.822265625, "context": ["birth_1"]}
+{"key": "time_transaction_full", "value": 4.855202913284302, "context": ["birth_1"]}
+{"key": "time_elgamal_decrypt", "value": 7.245852708816528, "context": ["buy_sources_0"]}
+{"key": "time_elgamal_decrypt", "value": 7.244343996047974, "context": ["buy_sources_0"]}
+{"key": "time_jsnark_prepare_proof", "value": 1.5301742553710938, "context": ["buy_sources_0"]}
+{"key": "time_libsnark_gen_proof", "value": 23.49191951751709, "context": ["buy_sources_0"]}
+{"key": "time_generate_proof", "value": 25.031371593475342, "context": ["buy_sources_0"]}
+{"key": "function_name", "value": "buy_sources", "context": ["buy_sources_0"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["buy_sources_0"]}
+{"key": "function_value", "value": "None", "context": ["buy_sources_0"]}
+{"key": "function_arg_0", "value": "[12334128559085064655144487607265346954122798443126229675016044779313255688472, 4325820829357124329844313819635945407091332390413798742356746058227147404016, 5859246700491694591676897941260192042680362273818434189650398611816274131026, 18397776660665256307997416754080689811744507696366441409295139479633851194425]", "context": ["buy_sources_0"]}
+{"key": "function_arg_1", "value": "[18187789785136405491501210053651225705804534417858593438643730278214096755291, 16632699056995845791088099655197819439286874995208580742068759536461453715335, 8443686425317642707474842693488557638532018765888586308914312658720342745120, 15034017998906721247195846475353655825471344784955929538213084603283693220574]", "context": ["buy_sources_0"]}
+{"key": "function_arg_2", "value": "[3427134719945120548630080709167044658795456990988742359370180286789893557128, 2491174181231082498973141635752739979624709927465326038690131343162890246231, 19436045421063254357413182115828623997536306635962171232949141615389192489269, 1510741619339789243359754086322044268824413922224918670065080314595755475708, 15588308332137621091427515498112014249136472379006279859303688209827047760542, 4293763723664124982727810781122945970853140041157791108454797180184087857043, 5943447949558635678881924609270143978781149881215680170026120291146707670756, 19878156271069219187387014779536877202550712659607873694018210408926086592838]", "context": ["buy_sources_0"]}
+{"key": "function_arg_3", "value": "[7001700956872389536956806964208697192090264008775201670742549212931490547982, 18998917501975800598665886348729696349481233729577425671130286771491987075543, 11189631288957423734694257306359891220614985474944836709826437957215883487750, 1595437665687073352432223130897692813242569802025987109048176959913088305759, 10216999876747901806801379457203034761377531665061206080823243564674503742156, 13799810679749447623952561848071786247250575127469797201988332626166011509487, 1986396077397306008719083025161773727498532273950426686312525859605228175302, 1943524097163798508081510568719718947828422474147761289431826306527667986794]", "context": ["buy_sources_0"]}
+{"key": "gas", "value": 446153, "context": ["buy_sources_0"]}
+{"key": "transaction_data_kb", "value": 1.634765625, "context": ["buy_sources_0"]}
+{"key": "time_transaction_full", "value": 44.79578185081482, "context": ["buy_sources_0"]}
+{"key": "time_jsnark_prepare_proof", "value": 1.205186128616333, "context": ["create_or_update_planet_0"]}
+{"key": "time_libsnark_gen_proof", "value": 19.5160915851593, "context": ["create_or_update_planet_0"]}
+{"key": "time_generate_proof", "value": 20.732053995132446, "context": ["create_or_update_planet_0"]}
+{"key": "function_name", "value": "create_or_update_planet", "context": ["create_or_update_planet_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["create_or_update_planet_0"]}
+{"key": "function_value", "value": "None", "context": ["create_or_update_planet_0"]}
+{"key": "function_arg_0", "value": "1", "context": ["create_or_update_planet_0"]}
+{"key": "function_arg_1", "value": "[4148563857099559080315186080758276757258384648894937207114, 3224613414446560946304855536952134738918966123133246983022, 6325526332278667850545639338246805286493399800719345945889375825699175625225]", "context": ["create_or_update_planet_0"]}
+{"key": "function_arg_2", "value": "[165935145341718519472765760655054391569024381146389314284, 2865695468706727147500230470478657909231283639568740237059, 6325526332278667850545639338246805286493399800719345945889375825699175625225]", "context": ["create_or_update_planet_0"]}
+{"key": "function_arg_3", "value": "[3812419264640041515370471151157418652859657770744459831185, 1277390796827479304426168989090985271636211668058894675151, 6378464797413270977217544072433947461588368857817902652467967413251662892483, 12867246703253132074275084561463892959976230080531372160092209048207495362453, 19461951025033744900221309759458614463526027874447753434847520465994150481366, 6784989618549340700756227969044736448896581320633473878309906514195593740163, 5765779202809027530998934540183985880528826728492880153918517560583531883900, 11189528061512418393173336876268221513217046404164994444764714861633024489322, 21204731893132423669867978209106481867238387997475821258366673735614648873321, 1134796604066124658384602748188192726343473216318050432935164494571238140964]", "context": ["create_or_update_planet_0"]}
+{"key": "function_arg_4", "value": "[2993986425642740303287386456197417963985673865542847690664671602628988082480, 15798496289235255151186436659253502938631837223553606157475720181878301245206, 7607363310081604317638964459887823377002789875931010394367805775980842608585, 19537018129358520198908562500262532597461147545965071771422448528429363622684, 5667290418112274292839853239798507602597461322275140861809555796890907932980, 9424489966913177467102073040734077851385381216337872713235568504961528745891, 7148730580556242022604209403864296794057781827146582883566550001621112429494, 16012175003592417600877183490889553178801591315400756237265560628202185681013]", "context": ["create_or_update_planet_0"]}
+{"key": "gas", "value": 635807, "context": ["create_or_update_planet_0"]}
+{"key": "transaction_data_kb", "value": 1.697265625, "context": ["create_or_update_planet_0"]}
+{"key": "time_transaction_full", "value": 25.213003396987915, "context": ["create_or_update_planet_0"]}
+{"key": "time_all_transactions", "value": 101.3831114768982, "context": []}

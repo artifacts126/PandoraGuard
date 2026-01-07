@@ -1,0 +1,56 @@
+pragma zkay ^0.3.0;
+
+contract IndexFunds {
+    mapping(address => uint32) stocks_in_funds;
+    mapping(address => uint32) stock_price;
+    uint32 current_funds_price;
+    mapping(address => uint32) balance;
+    mapping(address => mapping(address => uint32)) shares;
+    mapping(address => uint32) min_transaction_unit;
+
+    function add_stocks_to_funds(address stock, uint32 amount, uint32 initial_price) public {
+        require(stocks_in_funds[stock] == 0);
+        stocks_in_funds[stock] = amount;
+        stock_price[stock] = initial_price;
+        current_funds_price = current_funds_price + amount * initial_price;
+    }
+
+    function pay_into() public payable {
+        balance[me] = balance[me] + uint32(msg.value);
+    }
+
+    function pay_forward(uint32 value, address to) public {
+        require(value <= balance[me]);
+        balance[me] = balance[me] - value;
+        balance[to] = balance[to] + value;
+    }
+
+    function pay_out(uint32 val) public {
+        require(balance[me] >= val);
+        balance[me] = balance[me] - val;
+        msg.sender.transfer(val);
+    }
+
+    function transaction_unit(uint32 value) public {
+        min_transaction_unit[me] = value;
+    }
+
+    function buy_shares(address stock, uint32 num_units) public {
+        require(balance[me] >= num_units * min_transaction_unit[me] * current_funds_price);
+        shares[stock][me] = shares[stock][me] + num_units * min_transaction_unit[me];
+        balance[me] = balance[me] - num_units * min_transaction_unit[me] * current_funds_price;
+    }
+
+    function sell_shares(address stock, uint32 num_units) public {
+        require(shares[stock][me] >= num_units * min_transaction_unit[me]);
+        shares[stock][me] = shares[stock][me] - num_units * min_transaction_unit[me];
+        balance[me] = balance[me] + num_units * min_transaction_unit[me] * current_funds_price;
+    }
+
+    function report_new_stock_price(uint32 new_price) public payable {
+        require(stocks_in_funds[me] > 0);
+        uint32 old_price = stock_price[me];
+        stock_price[me] = new_price;
+        current_funds_price = current_funds_price - old_price * stocks_in_funds[me] + new_price * stocks_in_funds[me];
+    }
+}

@@ -1,0 +1,23 @@
+pragma zkay ^0.3.0;
+
+contract MPC {
+    address receiver;
+    uint32 vec;
+    uint32 offset;
+    mapping(uint => uint32) result;
+
+    function set_entry(uint32 val, uint32 os) public {
+        require(me == receiver);
+        vec = val;
+        offset = os;
+    }
+
+    function compute(uint32 index, uint32 x) public {
+        require(index >= 0 && index <= 9);
+        result[index] = (vec + offset * index) * x;
+    }
+
+    function initialize() public {
+        receiver = me;
+    }
+}

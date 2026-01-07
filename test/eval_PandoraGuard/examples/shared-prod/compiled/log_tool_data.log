@@ -1,0 +1,77 @@
+{"key": "bytecode length", "value": 936, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "elgamal"]}
+{"key": "gas", "value": 247838, "context": ["deploy_pki", "elgamal"]}
+{"key": "transaction_data_kb", "value": 1.830078125, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(449007656374715091223839500040442942948035534249706623566668640956629123334, 4179427941492315070396959285269811124855967820019787560315777753392402590553)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "bytecode length", "value": 5667, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_set_secret"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_set_secret"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_set_secret"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_set_secret"]}
+{"key": "gas", "value": 1269122, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_set_secret"]}
+{"key": "transaction_data_kb", "value": 11.0703125, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_set_secret"]}
+{"key": "time_transaction_full", "value": 0.05305123329162598, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_set_secret"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_foo"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_foo"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_foo"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_foo"]}
+{"key": "gas", "value": 1020267, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_foo"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_foo"]}
+{"key": "time_transaction_full", "value": 0.05335569381713867, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_foo"]}
+{"key": "bytecode length", "value": 4511, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_show_result"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_show_result"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_show_result"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_show_result"]}
+{"key": "gas", "value": 1019805, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_show_result"]}
+{"key": "transaction_data_kb", "value": 8.8125, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_show_result"]}
+{"key": "time_transaction_full", "value": 0.05215859413146973, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_show_result"]}
+{"key": "bytecode length", "value": 4512, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_consistency_transformation"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_consistency_transformation"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_consistency_transformation"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_consistency_transformation"]}
+{"key": "gas", "value": 1020021, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_consistency_transformation"]}
+{"key": "transaction_data_kb", "value": 8.814453125, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_consistency_transformation"]}
+{"key": "time_transaction_full", "value": 0.051841020584106445, "context": ["constructor_0", "constructor", "zk__Verify_SharedProd_consistency_transformation"]}
+{"key": "bytecode length", "value": 9318, "context": ["constructor_0", "constructor", "SharedProd"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "SharedProd"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "SharedProd"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "SharedProd"]}
+{"key": "gas", "value": 2053468, "context": ["constructor_0", "constructor", "SharedProd"]}
+{"key": "transaction_data_kb", "value": 18.201171875, "context": ["constructor_0", "constructor", "SharedProd"]}
+{"key": "function_name", "value": "upgradeTo", "context": ["constructor_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0"]}
+{"key": "function_arg_0", "value": "0xf1cD9eb4eA42137E777a261AB9f45f4D275c1a67", "context": ["constructor_0"]}
+{"key": "gas", "value": 34422, "context": ["constructor_0"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["constructor_0"]}
+{"key": "time_transaction_full", "value": 2.982977867126465, "context": ["constructor_0"]}
+{"key": "time_jsnark_prepare_proof", "value": 1.3087162971496582, "context": ["consistency_transformation_0"]}
+{"key": "time_libsnark_gen_proof", "value": 19.30682611465454, "context": ["consistency_transformation_0"]}
+{"key": "time_generate_proof", "value": 20.624467849731445, "context": ["consistency_transformation_0"]}
+{"key": "function_name", "value": "consistency_transformation", "context": ["consistency_transformation_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["consistency_transformation_0"]}
+{"key": "function_value", "value": "None", "context": ["consistency_transformation_0"]}
+{"key": "function_arg_0", "value": "[84687826752545230436557965502437023099092851374461974242863973179976002976, 20924297830877382246153554386120800637385532680722395123996854459828995109515, 4984652574156488006766249398898620263470134375679360482212785852873843713545, 19302009786690197579566319093885983882846819759569356119475242798742688261834, 11131389721202543158313100579655066998265073573138024575002510666318499805052, 8047244785271478806704785574211551401097395501584987653530467236322709104595, 4029928239783530207216994709266963795505625958624645145292081249464349606971, 19936020768310014700819690837446781464619829721212137000844286554819824276926, 18880344643541049332973871063507030837211746739594629732246786768885713929712, 21214468035150366795567597239116604181679639256783149756031364036406002540503, 19236867463802101639686085060117011916055360625281588872764302257242646521013, 8730132122791046006027788952307173335386545541071506541814597849402900574492, 17513451234205241504037433308187305877439491399024978878090839848885604354847, 17226133981650282520681373502599318738788438822416194140888688023012967229781, 20404618768233348375044707818685620362260464448401748131379099175204123709188, 19369648505350881556415479159906961608269784956901740073108951688962100236304, 11744827512472572775849747700742649739297864045719391825696439525742854013271, 14685456651826212186224564215623007945770354199982970504280511543265739807081, 16880188722696778900638086653704975710229311790181766906287804629476102951414, 1889576400304134789191376205069296715687865654711998618607059254050561172166, 7225278315975670681768941566690852763085917729073048329741191731037753314757, 16204907766280250236842177560895346035029520283025649134807470676849410553551, 10155369333963324355266370869622408924093748757698947645964095865817595957921, 21032623832358435740188728137048846859816131180897843269116742665587572495012]", "context": ["consistency_transformation_0"]}
+{"key": "function_arg_1", "value": "[12755303177648846555728373749604860235972047519296903201907494039801172513716, 4304146413896391554162110305362049614321581079591406914356666178656874639116, 15449408447032979388435217069176395645904951218255231903001774643744045632840, 19043210389431092029823079454792307601151897990426754399380996643035809188662, 15624620936143420955148207684721511026832425822318642461118818172156223577692, 12919566703065891171085179871383249200905223688927289734808326903936924597518, 21256381615170932605406157622795388319076397097849699298161250888885579727552, 7928993323206103152692137883470967486983440281511881433628704291184113333493]", "context": ["consistency_transformation_0"]}
+{"key": "gas", "value": 766381, "context": ["consistency_transformation_0"]}
+{"key": "transaction_data_kb", "value": 2.134765625, "context": ["consistency_transformation_0"]}
+{"key": "time_transaction_full", "value": 27.59860110282898, "context": ["consistency_transformation_0"]}
+{"key": "time_jsnark_prepare_proof", "value": 0.28606224060058594, "context": ["set_secret_1"]}
+{"key": "time_libsnark_gen_proof", "value": 0.9534304141998291, "context": ["set_secret_1"]}
+{"key": "time_generate_proof", "value": 1.2413897514343262, "context": ["set_secret_1"]}
+{"key": "function_name", "value": "set_secret", "context": ["set_secret_1"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["set_secret_1"]}
+{"key": "function_value", "value": "None", "context": ["set_secret_1"]}
+{"key": "function_arg_0", "value": "[11990471751272416462050020860033432840477341755272590222602583311840985232879, 21299101826357836225010606932914474822595151815606578440568850047880562209745, 17298405232191569328034004487546296988975839338727451720143635980995342579732, 2492325801412779597174180858506304514465231072322560884189961855000749653402]", "context": ["set_secret_1"]}
+{"key": "function_arg_1", "value": "[]", "context": ["set_secret_1"]}
+{"key": "function_arg_2", "value": "[6313449857600027930444614078867379536877203951108755139979117544733630958476, 15870426101645275770182495227174752464019254423955289754734831572404094423110, 10579971476971530667735948355861569767474987277102536883479329497305730658660, 12998120583893146365555609998349107197124519670818787011461382653403705183656, 1333890549041121169627606553933884068353058497445482876134890647385405467787, 16407189621489775168456507441205876367527093076371625039821292142662117966329, 14490744698155156390871031785909730672296773346104495778868242206506573051218, 18996019431348019893608628057815890335494421227393094724051197681869092326532]", "context": ["set_secret_1"]}
+{"key": "gas", "value": 313038, "context": ["set_secret_1"]}
+{"key": "transaction_data_kb", "value": 0.884765625, "context": ["set_secret_1"]}
+{"key": "time_transaction_full", "value": 3.336052894592285, "context": ["set_secret_1"]}
+{"key": "time_all_transactions", "value": 34.071940422058105, "context": []}

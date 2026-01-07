@@ -1,0 +1,4 @@
+{"key": "originalLoc", "value": 46, "context": ["zether.zkay"]}
+{"key": "time_circuit_compilation", "value": 0.20365118980407715, "context": ["zether.zkay"]}
+{"key": "time_key_generation", "value": 5.7220458984375e-06, "context": ["zether.zkay"]}
+{"key": "time_compileFull", "value": 7.090779542922974, "context": ["zether.zkay"]}

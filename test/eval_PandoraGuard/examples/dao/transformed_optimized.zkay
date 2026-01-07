@@ -1,0 +1,87 @@
+pragma zkay ^0.3.0;
+
+contract Dao {
+    final address admin;
+    uint32 funds_original;
+    uint32 mean_target_original;
+    uint32 min_target_original;
+    uint32 max_target_original;
+    uint counter;
+    bool agree_dao;
+    mapping(address => uint32) coins_original;
+    mapping(address => uint32) votes_original;
+    mapping(address => uint32) accumulated_votes_original;
+    uint32@admin<+> funds;
+    uint32@admin<+> mean_target;
+    uint32@admin<+> min_target;
+    uint32@admin<+> max_target;
+    mapping(address!x => uint32@x<+>) coins;
+    mapping(address!x => uint32@x<+>) votes;
+    mapping(address!x => uint32@x<+>) accumulated_votes;
+
+    constructor() public {
+        admin = me;
+        agree_dao = false;
+    }
+
+    function set_target(uint32@me<+> mean, uint32@me<+> min, uint32@me<+> max) public {
+        require(me == admin);
+        mean_target = mean;
+        min_target = min;
+        max_target = max;
+    }
+
+    function fund() public payable {
+        coins[me] = addhom(unhom(coins[me]) + reveal(uint32(msg.value), me));
+    }
+
+    function burn(uint32 val) public {
+        require(reveal(unhom(coins[me]) >= reveal(val, me), all));
+        coins[me] = addhom(unhom(coins[me]) - reveal(val, me));
+        msg.sender.transfer(val);
+    }
+
+    function buy_votes(uint32@me<+> vote) public {
+        require(reveal(unhom(coins[me]) >= unhom(vote), all));
+        coins[me] = addhom(unhom(coins[me]) - unhom(vote));
+        votes[me] = addhom(unhom(votes[me]) + unhom(vote));
+    }
+
+    function start(uint32@me<+> vote) public {
+        require(me == admin);
+        require(reveal(unhom(votes[me]) >= unhom(vote), all));
+        funds = vote;
+        votes[me] = addhom(unhom(votes[me]) - unhom(vote));
+        accumulated_votes[me] = addhom(unhom(accumulated_votes[me]) + unhom(vote));
+    }
+
+    function dao(uint32@me<+> vote) public {
+        require(me != admin);
+        require(reveal(unhom(votes[me]) >= unhom(vote), all));
+        funds = funds + reveal(vote, admin);
+        votes[me] = addhom(unhom(votes[me]) - unhom(vote));
+        accumulated_votes[me] = addhom(unhom(accumulated_votes[me]) + unhom(vote));
+        counter = counter + 1;
+    }
+
+    function decide() public {
+        require(me == admin);
+        require(reveal(unhom(funds) >= unhom(min_target) && unhom(funds) <= unhom(max_target) && unhom(funds) >= unhom(mean_target) * reveal(counter, me), all));
+        agree_dao = true;
+    }
+
+    function consistency_transformation() public {
+        funds = reveal(funds_original, admin);
+        mean_target = reveal(mean_target_original, admin);
+        min_target = reveal(min_target_original, admin);
+        max_target = reveal(max_target_original, admin);
+        address local_var_1 = 0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69;
+        coins[local_var_1] = reveal(coins_original[local_var_1], local_var_1);
+        address local_var_2 = 0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF;
+        coins[local_var_2] = reveal(coins_original[local_var_2], local_var_2);
+        votes[local_var_1] = reveal(votes_original[local_var_1], local_var_1);
+        votes[local_var_2] = reveal(votes_original[local_var_2], local_var_2);
+        accumulated_votes[local_var_1] = reveal(accumulated_votes_original[local_var_1], local_var_1);
+        accumulated_votes[local_var_2] = reveal(accumulated_votes_original[local_var_2], local_var_2);
+    }
+}

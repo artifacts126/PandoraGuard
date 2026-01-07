@@ -1,0 +1,28 @@
+2026-01-04_21-03-43 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-43 [DEBUG]: Block #1-0xc7d3..688a reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-43 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-43 [DEBUG]: Block #2-0xda30..d994 reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-43 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-43 [DEBUG]: Block #3-0x50d1..6388 reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-43 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-43 [DEBUG]: Block #4-0x2e4a..82d8 reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-44 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-44 [DEBUG]: Block #5-0x75a5..7a8d reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-44 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-44 [DEBUG]: Block #6-0x9acd..31f9 reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-44 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-44 [DEBUG]: Block #7-0x265c..32ef reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-44 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-44 [DEBUG]: Block #8-0xa0b7..dce5 reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-44 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-44 [DEBUG]: Block #9-0xa217..e4e2 reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-44 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-44 [DEBUG]: Block #10-0x8310..58ce reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-44 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-44 [DEBUG]: Block #11-0x4483..d5ce reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-44 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-44 [DEBUG]: Block #12-0xd054..b42c reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-45 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-45 [DEBUG]: Block #13-0x3998..8fec reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots
+2026-01-04_21-03-45 [DEBUG]: BLOCK REWARD: 2000000000000000000 -> b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+2026-01-04_21-03-45 [DEBUG]: Block #14-0x7b46..4e8b reads 2 unique node hashes, 1 addresses, 0 bytecodes, and 0 storage slots

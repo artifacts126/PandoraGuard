@@ -1,0 +1,130 @@
+pragma zkay ^0.3.0;
+
+// META-NAME dark-forest
+// META-DESC Dark Forest allowing to roam in the unknown universe.
+// META-ADD
+
+contract DarkForest {
+	final address admin;
+	mapping(address!x => uint32@x<+>) balance;
+	
+	mapping(uint32 => address) planet_owner;
+	mapping(uint32 => uint32) planet_location_x;
+	mapping(uint32 => uint32) planet_location_y;
+	mapping(uint32 => uint32) planet_epoch_population;
+	mapping(uint32 => uint32) planet_epoch_silver;
+	
+	mapping(address!x => uint32@x<+>) player_location_x;
+	mapping(address!x => uint32@x<+>) player_location_y;
+	mapping(address!x => uint32@x<+>) player_population;
+	mapping(address!x => uint32@x<+>) player_silver;
+
+	constructor() public {
+		admin = me;
+	}
+	
+	function pay_into() public payable {
+		balance[me] += uint32(msg.value);
+	}
+
+	function pay_out(uint32 val) public {
+	    require(reveal(balance[me] >= val, all));
+	    balance[me] -= val;
+	    msg.sender.transfer(val);
+	}
+	
+	function move_X(uint32 distance) public {
+	    require(reveal(balance[me] >= distance, all));
+		player_location_x[me] += distance;
+		balance[me] -= distance;
+		balance[admin] += distance;
+	}
+	
+	function move_private_X(uint32@me<+> distance) public {
+	    require(reveal(player_silver[me] >= distance, all));
+		player_location_x[me] += distance;
+		player_silver[me] -= distance;
+	}
+	
+	function move_Y(uint32 distance) public {
+		require(reveal(balance[me] >= distance, all));
+		player_location_y[me] += distance;
+		balance[me] -= distance;
+		balance[admin] += distance;
+	}
+	
+	function move_private_Y(uint32@me<+> distance) public {
+		require(reveal(player_silver[me] >= distance, all));
+		player_location_y[me] += distance;
+		player_silver[me] -= distance;
+	}
+
+	function move_X_Y(uint32 distance_x, uint32 distance_y) public {
+		require(reveal(balance[me] >= (distance_x + distance_y), all));
+		player_location_x[me] += distance_x;
+		player_location_y[me] += distance_y;
+		balance[me] -= (distance_x + distance_y);
+		balance[admin] += (distance_x + distance_y);
+	}
+
+	function move_private_X_private_Y(uint32 @me<+>distance_x, uint32@me<+> distance_y) public {
+		require(reveal(player_silver[me] >= (distance_x + distance_y), all));
+		player_location_x[me] += distance_x;
+		player_location_y[me] += distance_y;
+		player_silver[me] -= (distance_x + distance_y);
+	}
+	
+	function create_planet(uint32 planet_ID, uint32 x, uint32 y, uint32 population, uint32 silver) public {
+	    require(me == admin);
+		planet_owner[planet_ID] = admin;
+        planet_location_x[planet_ID] = x;
+        planet_location_y[planet_ID] = y;
+        planet_epoch_population[planet_ID] = population;
+        planet_epoch_silver[planet_ID] = silver;
+	}
+	
+	function attack_planet(uint32 planet_ID, uint32@me<+> population) public {
+	    require(reveal(player_population[me] >= population, all));
+	    require(reveal(player_population[me] >= planet_epoch_population[planet_ID], all));
+		player_population[me] -= population;
+		planet_owner[planet_ID] = me;
+	}
+
+	function buy_population(uint32@me<+> population) public {
+	    require(reveal(balance[me] >= population, all));
+	    player_population[me] += population;
+		balance[me] -= population;
+		balance[admin] += reveal(population, admin);
+	}
+
+	function buy_silver(uint32@me<+> silver) public {
+	    require(reveal(balance[me] >= silver, all));
+	    player_silver[me] += silver;
+		balance[me] -= silver;
+		balance[admin] += reveal(silver, admin);
+	}
+
+	function buy_population_silver(uint32@me<+> population, uint32@me<+> silver) public {
+	    require(reveal(balance[me] >= (population + silver), all));
+	    player_population[me] += population;
+	    player_silver[me] += silver;
+		balance[me] -= (population + silver);
+		balance[admin] += reveal((population + silver), admin);
+	}
+
+	function epoch_add_sources(uint32 planet_ID) public {
+	    require(planet_owner[planet_ID] == me);
+	    player_population[me] += planet_epoch_population[planet_ID];
+	    player_silver[me] += planet_epoch_silver[planet_ID];
+	}
+	
+	function epoch_add_population(uint32 planet_ID) public {
+	    require(planet_owner[planet_ID] == me);
+	    player_population[me] += planet_epoch_population[planet_ID];
+	}
+
+	function epoch_add_silver(uint32 planet_ID) public {
+	    require(planet_owner[planet_ID] == me);
+	    player_silver[me] += planet_epoch_silver[planet_ID];
+	}
+}

@@ -1,0 +1,42 @@
+{"key": "bytecode length", "value": 4770, "context": ["constructor", "Inheritance"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor", "Inheritance"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor", "Inheritance"]}
+{"key": "function_value", "value": "None", "context": ["constructor", "Inheritance"]}
+{"key": "gas", "value": 1071614, "context": ["constructor", "Inheritance"]}
+{"key": "transaction_data_kb", "value": 9.318359375, "context": ["constructor", "Inheritance"]}
+{"key": "bytecode length", "value": 3130, "context": []}
+{"key": "function_name", "value": "constructor", "context": []}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": []}
+{"key": "function_value", "value": "None", "context": []}
+{"key": "function_arg_0", "value": "0x153b84F377C6C7a7D93Bd9a717E48097Ca6Cfd11", "context": []}
+{"key": "function_arg_1", "value": "b''", "context": []}
+{"key": "gas", "value": 343194, "context": []}
+{"key": "transaction_data_kb", "value": 6.365234375, "context": []}
+{"key": "function_name", "value": "initialize", "context": ["initialize_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["initialize_0"]}
+{"key": "function_value", "value": "None", "context": ["initialize_0"]}
+{"key": "gas", "value": 110096, "context": ["initialize_0"]}
+{"key": "transaction_data_kb", "value": 0.009765625, "context": ["initialize_0"]}
+{"key": "time_transaction_full", "value": 0.0356903076171875, "context": ["initialize_0"]}
+{"key": "function_name", "value": "buy", "context": ["buy_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["buy_0"]}
+{"key": "function_value", "value": "1000", "context": ["buy_0"]}
+{"key": "gas", "value": 65823, "context": ["buy_0"]}
+{"key": "transaction_data_kb", "value": 0.009765625, "context": ["buy_0"]}
+{"key": "time_transaction_full", "value": 0.13346409797668457, "context": ["buy_0"]}
+{"key": "function_name", "value": "pledge_inheritance", "context": ["pledge_inheritance_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["pledge_inheritance_0"]}
+{"key": "function_value", "value": "None", "context": ["pledge_inheritance_0"]}
+{"key": "function_arg_0", "value": "b'h\\x13\\xeb\\x93b7.\\xefb\\x00\\xf3\\xb1\\xdb\\xc3\\xf8\\x19g\\x1c\\xbai'", "context": ["pledge_inheritance_0"]}
+{"key": "function_arg_1", "value": "50", "context": ["pledge_inheritance_0"]}
+{"key": "gas", "value": 92440, "context": ["pledge_inheritance_0"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["pledge_inheritance_0"]}
+{"key": "time_transaction_full", "value": 0.23711824417114258, "context": ["pledge_inheritance_0"]}
+{"key": "function_name", "value": "sell", "context": ["sell_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["sell_0"]}
+{"key": "function_value", "value": "None", "context": ["sell_0"]}
+{"key": "function_arg_0", "value": "10", "context": ["sell_0"]}
+{"key": "gas", "value": 41319, "context": ["sell_0"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["sell_0"]}
+{"key": "time_transaction_full", "value": 0.18402600288391113, "context": ["sell_0"]}
+{"key": "time_all_transactions", "value": 2.2355291843414307, "context": []}

@@ -1,0 +1,94 @@
+{"key": "bytecode length", "value": 938, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "gas", "value": 248258, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "transaction_data_kb", "value": 1.833984375, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "bytecode length", "value": 936, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "elgamal"]}
+{"key": "gas", "value": 247838, "context": ["deploy_pki", "elgamal"]}
+{"key": "transaction_data_kb", "value": 1.830078125, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(6325526332278667850545639338246805286493399800719345945889375825699175625225,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(449007656374715091223839500040442942948035534249706623566668640956629123334, 4179427941492315070396959285269811124855967820019787560315777753392402590553)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(19090310951707302316100886367560642938039444374027034457973349127870599743883,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(13701998475233943465458696751977660315689779626931201443029885127224748799894, 16016799950875163697800280968893391004399733300328865076169153407683330223977)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "originalLoc", "value": 0, "context": ["constructor_0"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "time_transaction_full", "value": 0.05469632148742676, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_create_or_update_planet"]}
+{"key": "bytecode length", "value": 4899, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "gas", "value": 1103410, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "transaction_data_kb", "value": 9.5703125, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "time_transaction_full", "value": 0.051656484603881836, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_birth"]}
+{"key": "bytecode length", "value": 4512, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "gas", "value": 1020045, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "transaction_data_kb", "value": 8.814453125, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "time_transaction_full", "value": 0.053690195083618164, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_move"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "time_transaction_full", "value": 0.051451683044433594, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_attack_planet"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "gas", "value": 1020255, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "time_transaction_full", "value": 0.05349016189575195, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_confirm_attack"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "gas", "value": 1020279, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "time_transaction_full", "value": 0.05266523361206055, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_epoch_add_sources"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "gas", "value": 1020267, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "time_transaction_full", "value": 0.050911903381347656, "context": ["constructor_0", "constructor", "zk__Verify_DarkForest_buy_sources"]}
+{"key": "bytecode length", "value": 19951, "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "gas", "value": 4369641, "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "transaction_data_kb", "value": 38.96875, "context": ["constructor_0", "constructor", "DarkForest"]}
+{"key": "time_transaction_full", "value": 3.2778449058532715, "context": ["constructor_0"]}
+{"key": "time_all_transactions", "value": 4.092318058013916, "context": []}

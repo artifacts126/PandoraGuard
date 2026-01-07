@@ -1,0 +1,113 @@
+{"key": "bytecode length", "value": 938, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "gas", "value": 248258, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "transaction_data_kb", "value": 1.833984375, "context": ["deploy_pki", "ecdh-chaskey"]}
+{"key": "bytecode length", "value": 936, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "constructor", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_sender", "value": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf", "context": ["deploy_pki", "elgamal"]}
+{"key": "function_value", "value": "None", "context": ["deploy_pki", "elgamal"]}
+{"key": "gas", "value": 247838, "context": ["deploy_pki", "elgamal"]}
+{"key": "transaction_data_kb", "value": 1.830078125, "context": ["deploy_pki", "elgamal"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(6325526332278667850545639338246805286493399800719345945889375825699175625225,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(449007656374715091223839500040442942948035534249706623566668640956629123334, 4179427941492315070396959285269811124855967820019787560315777753392402590553)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_prepare"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_prepare"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_prepare"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_prepare"]}
+{"key": "gas", "value": 1020291, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_prepare"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_prepare"]}
+{"key": "time_transaction_full", "value": 0.05308103561401367, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_prepare"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_send"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_send"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_send"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_send"]}
+{"key": "gas", "value": 1020243, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_send"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_send"]}
+{"key": "time_transaction_full", "value": 0.05304384231567383, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_send"]}
+{"key": "bytecode length", "value": 4513, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_consistency_transformation"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_consistency_transformation"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_consistency_transformation"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_consistency_transformation"]}
+{"key": "gas", "value": 1020243, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_consistency_transformation"]}
+{"key": "transaction_data_kb", "value": 8.81640625, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_consistency_transformation"]}
+{"key": "time_transaction_full", "value": 0.0536341667175293, "context": ["constructor_0", "constructor", "zk__Verify_ObliviousTransfer_consistency_transformation"]}
+{"key": "bytecode length", "value": 9998, "context": ["constructor_0", "constructor", "ObliviousTransfer"]}
+{"key": "function_name", "value": "constructor", "context": ["constructor_0", "constructor", "ObliviousTransfer"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0", "constructor", "ObliviousTransfer"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0", "constructor", "ObliviousTransfer"]}
+{"key": "gas", "value": 2200210, "context": ["constructor_0", "constructor", "ObliviousTransfer"]}
+{"key": "transaction_data_kb", "value": 19.529296875, "context": ["constructor_0", "constructor", "ObliviousTransfer"]}
+{"key": "function_name", "value": "upgradeTo", "context": ["constructor_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["constructor_0"]}
+{"key": "function_value", "value": "None", "context": ["constructor_0"]}
+{"key": "function_arg_0", "value": "0xf1cD9eb4eA42137E777a261AB9f45f4D275c1a67", "context": ["constructor_0"]}
+{"key": "gas", "value": 34489, "context": ["constructor_0"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["constructor_0"]}
+{"key": "time_transaction_full", "value": 2.380756139755249, "context": ["constructor_0"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(19090310951707302316100886367560642938039444374027034457973349127870599743883,)", "context": ["announcePk"]}
+{"key": "gas", "value": 63283, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.072265625, "context": ["announcePk"]}
+{"key": "function_name", "value": "announcePk", "context": ["announcePk"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["announcePk"]}
+{"key": "function_value", "value": "None", "context": ["announcePk"]}
+{"key": "function_arg_0", "value": "(13701998475233943465458696751977660315689779626931201443029885127224748799894, 16016799950875163697800280968893391004399733300328865076169153407683330223977)", "context": ["announcePk"]}
+{"key": "gas", "value": 83993, "context": ["announcePk"]}
+{"key": "transaction_data_kb", "value": 0.134765625, "context": ["announcePk"]}
+{"key": "time_jsnark_prepare_proof", "value": 1.4736378192901611, "context": ["consistency_transformation_0"]}
+{"key": "time_libsnark_gen_proof", "value": 23.857218742370605, "context": ["consistency_transformation_0"]}
+{"key": "time_generate_proof", "value": 25.335967779159546, "context": ["consistency_transformation_0"]}
+{"key": "function_name", "value": "consistency_transformation", "context": ["consistency_transformation_0"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["consistency_transformation_0"]}
+{"key": "function_value", "value": "None", "context": ["consistency_transformation_0"]}
+{"key": "function_arg_0", "value": "[9427849302224299893984070701263330466232968745598310535608665376568972816045, 1953053848289727311576371198682229059053130996601951636562075125257194347235, 19470994541696911283221595202751936014187089086863512457744441295889396127192, 10721460369100152346621473221570544702910933766774369531031325936951613636661, 4534871742600793265903557015509664998189162244320230749196409006949892155502, 20587336155037648291820968116955201104223216144010891100205789622870790462265, 13237232236642453540825072079437608908528991849658923820215455340302749776254, 7322386142944781457393850616208288813325052567329053252233868984975661190834, 10760784479156884706208396036003237379826351120005892084624683517793960259237, 15574023276169574224271698086768115857811566664949282420935087905882887965159, 12313918108885116036506272020039797209192181460877530033705101962772150856768, 13645218990784759342162178836206319841583780011823129939561933933557507433833, 10524828518029120756797599533951829741735742335302208325163468783763796915556, 18675022887796995142929368342448632458019894454191249418157545773882686877758, 8533394969588876213744923827141220422408279912642652825342995445411529377341, 8627244718007925459682338450589184020914136576747667416005212715258202469894, 20030661549472435288000307501820817951222244363456589481375420403201352406738, 12979283433315388670377938220908892239872863698631882174373961703491801446606, 12821143115891106212878314871768784192095229271822665759161324942758528073936, 21605462715355345878087878339708108339477047619565329150506864334189136119903, 9549022923491727831508945547613098041297334620606274427665526080075355162602, 1586374165063103570106624802831005780056610988946496789859583938751785849170, 2830249486039012439806040078173856753410258701382643774662813881065571540758, 5088629814469145299498394149371453183632215205441982646197388145492471507604, 203112212406692028528067823550002891371409328585113353798464057937052657736, 7926521658371143546143218929771198872857086662365297432141720614179485055227, 9447631101855884565274332967099839460798009220532320302182200539926780105671, 16761721692727579140319580754715965322936702155680557087417208366401597525086]", "context": ["consistency_transformation_0"]}
+{"key": "function_arg_1", "value": "[15708664342446401436140216050748246300837978208894506379361576018121317419884, 16296464934054941901877263534289839920883517165151588422169896991635670474821, 21687996785716991815856418223072216344644256814039803454118333805771523303323, 11472500608141193769827614361641319707071458874848007596850597218282282339042, 7149681786830264653532611998838102486876991897014620808916859494562269575923, 2395227050189526146950798980584192426505489575196901497317017946846675016915, 11865074189456759900210331120943027765636641476916278897945309189877540087436, 19756101261221311910286766781991839358618700042082277024938172852747271957774]", "context": ["consistency_transformation_0"]}
+{"key": "gas", "value": 852905, "context": ["consistency_transformation_0"]}
+{"key": "transaction_data_kb", "value": 2.384765625, "context": ["consistency_transformation_0"]}
+{"key": "time_transaction_full", "value": 33.22242617607117, "context": ["consistency_transformation_0"]}
+{"key": "time_elgamal_decrypt", "value": 0.3719472885131836, "context": ["prepare_1"]}
+{"key": "time_elgamal_decrypt", "value": 0.3665885925292969, "context": ["prepare_1"]}
+{"key": "time_jsnark_prepare_proof", "value": 0.9746003150939941, "context": ["prepare_1"]}
+{"key": "time_libsnark_gen_proof", "value": 12.516252517700195, "context": ["prepare_1"]}
+{"key": "time_generate_proof", "value": 13.499098062515259, "context": ["prepare_1"]}
+{"key": "function_name", "value": "prepare", "context": ["prepare_1"]}
+{"key": "function_sender", "value": "0x2B5AD5c4795c026514f8317c7a215E218DcCD6cF", "context": ["prepare_1"]}
+{"key": "function_value", "value": "None", "context": ["prepare_1"]}
+{"key": "function_arg_0", "value": "[12952901355489277543525412388989299462011080821428510440386235587010125299796, 777436503672941155836558740711042689916084707294276967338957288538059450410, 18882590436607305145796544607306237311757319388591935282799275316250358159019, 3097449044921900913740603399048460059806387715988535791577827559160181016031]", "context": ["prepare_1"]}
+{"key": "function_arg_1", "value": "[6967555928590478678478655920630605120928359832712931452445902272255807989320, 4376675665584056290032353744723328481637276919346180087682180456937784672810, 4932425593301265438573353207899609442358338991817041190445424823482464096900, 8369862050373637900567056064448833918254460567501298219958486094527502419810]", "context": ["prepare_1"]}
+{"key": "function_arg_2", "value": "[1]", "context": ["prepare_1"]}
+{"key": "function_arg_3", "value": "[11050289054023503020345426855611203181159433150298957532422687865788927703868, 18291151394760513520081515822194777792262111588296356859180839238867837486921, 9079274139515465901077593906353263814056867463744751773404361062569331897257, 5342327182481093392660232302998376378533292152769934958669871658702253425024, 11091904056542397033763146654525115121726583615062007944416965747400744817273, 20733838012552803586182649578473968271462645584012803408887352525766855529120, 19336911521796455554659204352448961272710201255613690849211313612617638554345, 13264319248131416268746687504288361686174977773677135649068860909800918548974]", "context": ["prepare_1"]}
+{"key": "gas", "value": 304138, "context": ["prepare_1"]}
+{"key": "transaction_data_kb", "value": 1.197265625, "context": ["prepare_1"]}
+{"key": "time_transaction_full", "value": 17.18141508102417, "context": ["prepare_1"]}
+{"key": "time_elgamal_decrypt", "value": 0.39412426948547363, "context": ["send_5"]}
+{"key": "time_elgamal_decrypt", "value": 0.3917989730834961, "context": ["send_5"]}
+{"key": "time_jsnark_prepare_proof", "value": 1.4063217639923096, "context": ["send_5"]}
+{"key": "time_libsnark_gen_proof", "value": 20.979557037353516, "context": ["send_5"]}
+{"key": "time_generate_proof", "value": 22.390747785568237, "context": ["send_5"]}
+{"key": "function_name", "value": "send", "context": ["send_5"]}
+{"key": "function_sender", "value": "0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69", "context": ["send_5"]}
+{"key": "function_value", "value": "None", "context": ["send_5"]}
+{"key": "function_arg_0", "value": "1", "context": ["send_5"]}
+{"key": "function_arg_1", "value": "[18368028634565379404079432474818072600597348369731585667853410423657118182401, 17529059968290303510565595895085419607498686207108062677463763490532998050044, 20602414558894422471233788654096538563241472513764926222158876060684088740089, 17173800627722489021443529677698260281736710918941577960040199489806883851451]", "context": ["send_5"]}
+{"key": "function_arg_2", "value": "[19114198269625229622035653632227309481334990039157310991816080207959507696195, 3978430471518247115414834758288784042094571176470950806916582818223832050898, 6344809580682270880231004349021756526722317059589703498919626969319839889540, 9392237394742111589374544017223295949746179367091010751093350923975083169539]", "context": ["send_5"]}
+{"key": "function_arg_3", "value": "[2770847326727048811744370537268740272140616175011224409010201474025264644243, 18709631283149768032003466859024699342967153597577351421086938588993193205465, 5975832557864034131423650120248595360103041861441707242668757674818191210654, 7309484388871772977833217284429959056472004801020541636883946500975158796459]", "context": ["send_5"]}
+{"key": "function_arg_4", "value": "[3019694090737018369301631768370743949568854529073334076589893898514629634102, 7617923333698300057049321446841857175698980295319783073221840782924044621428, 10168635561580368713404963234926200105812068030837617600180637671619079893148, 21230570147855768248020986076226240348079316861268489474245192494063456279648, 92789474749216603678448934423555641665117857732549222591393211468898274775, 15132790113782181924888808338321489583623947265513799049833456107512632982578, 11907603869315780605871702127288084853237977052078148142580587192887258331681, 4661739522206461690843471594601265201006559597062634595106083802617269190842]", "context": ["send_5"]}
+{"key": "gas", "value": 307932, "context": ["send_5"]}
+{"key": "transaction_data_kb", "value": 1.447265625, "context": ["send_5"]}
+{"key": "time_transaction_full", "value": 28.962796211242676, "context": ["send_5"]}
+{"key": "time_all_transactions", "value": 87.79183411598206, "context": []}

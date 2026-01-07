@@ -1,0 +1,42 @@
+pragma zkay ^0.3.0;
+
+contract SharedProd {
+    final address owner;
+    uint32 secret_original;
+    mapping(address => uint32) secret_result_original;
+    mapping(address => uint32) public_result;
+    uint32@owner<+> secret;
+    mapping(address => uint32@owner<+>) secret_result;
+
+    constructor() public {
+        owner = me;
+    }
+
+    function set_secret(uint32@me<+> x) public {
+        require(me == owner);
+        secret = x;
+    }
+
+    function foo(uint32@me<+> x) public {
+        secret_result[me] = secret * reveal(x, owner);
+    }
+
+    function show_result(address target) public {
+        require(me == owner);
+        public_result[target] = reveal(secret_result[target], all);
+    }
+
+    function consistency_transformation() public {
+        secret = reveal(secret_original, owner);
+        address local_var_1 = 0x6813Eb9362372EEF6200f3b1dbC3f819671cBA69;
+        secret_result[local_var_1] = reveal(secret_result_original[local_var_1], owner);
+        address local_var_2 = 0x1efF47bc3a10a45D4B230B5d10E37751FE6AA718;
+        secret_result[local_var_2] = reveal(secret_result_original[local_var_2], owner);
+        address local_var_3 = 0xe1AB8145F7E55DC933d51a18c793F901A3A0b276;
+        secret_result[local_var_3] = reveal(secret_result_original[local_var_3], owner);
+        address local_var_4 = 0xd41c057fd1c78805AAC12B0A94a405c0461A6FBb;
+        secret_result[local_var_4] = reveal(secret_result_original[local_var_4], owner);
+        address local_var_5 = 0xE57bFE9F44b819898F47BF37E5AF72a0783e1141;
+        secret_result[local_var_5] = reveal(secret_result_original[local_var_5], owner);
+    }
+}
